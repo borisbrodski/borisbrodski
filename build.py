@@ -165,13 +165,13 @@ def main() -> int:
 
     base = dict(site=site, year=YEAR_NOW, cv_de=cv_de,
                 skills_pdf=skills_pdf if (STATIC / skills_pdf).exists() else None)
-    urls = []
+    pages_built = 0
 
     def render(template: str, out: Path, **ctx):
+        nonlocal pages_built
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(env.get_template(template).render(**base, **ctx), encoding="utf-8")
-        rel = out.relative_to(OUT).as_posix().replace("index.html", "")
-        urls.append(f"https://{site['domain']}/{rel}")
+        pages_built += 1
 
     # directions
     for d in site["directions"]:
@@ -199,14 +199,11 @@ def main() -> int:
            talks=talks_for(talks, None), education=education, cv_pdfs=cv_pdfs)
 
     render("404.html", OUT / "404.html")
-    urls.pop()  # 404 is not a sitemap entry
 
-    (OUT / "sitemap.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: https://{site['domain']}/sitemap.xml\n")
-    print(f"built {len(urls)} pages -> {OUT.relative_to(ROOT)}/")
+    # Permissive robots.txt: crawlers must be able to fetch pages so they can
+    # honour the noindex meta tag. Do not Disallow, and do not publish a sitemap.
+    (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n")
+    print(f"built {pages_built} pages -> {OUT.relative_to(ROOT)}/")
     return 0
 
 

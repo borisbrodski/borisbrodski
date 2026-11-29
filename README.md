@@ -37,3 +37,5 @@ make serve    # build and open http://localhost:8000
 ```
 
 Pushing to `main` builds and deploys through GitHub Actions (`.github/workflows/pages.yml`). PDF downloads are picked up automatically when placed in `static/cv/`: `boris-brodski-skills.pdf` for the skills timeline, `boris-brodski-<direction>.pdf` for the one-page CVs, and any `*-de.pdf` for the full German profile.
+
+The live site is intentionally kept out of search engines (`noindex, nofollow, noarchive` on every HTML page). `robots.txt` stays permissive (`Allow: /`, no `Disallow`, no sitemap) so crawlers can still fetch pages and honour the meta tag. PDF CVs cannot carry a noindex tag on GitHub Pages.

@@ -32,5 +32,13 @@ Drop `static/cv/boris-brodski-skills.pdf` (skills timeline), `static/cv/boris-br
 links them automatically when present. The skills PDF is the one with no phone number, street
 address, date of birth, or certificate scans.
 
+## Search indexing
+The site must stay reachable by direct link but must not appear in search engines. Every HTML
+page (via `templates/base.html`, including the 404 page) carries
+`<meta name="robots" content="noindex, nofollow, noarchive">` (and a matching `googlebot` tag).
+`robots.txt` must stay permissive (`Allow: /`, no `Disallow`, no `Sitemap:`) so crawlers can
+see those tags. Do not regenerate `sitemap.xml`. PDFs under `static/cv/` cannot carry noindex
+on GitHub Pages.
+
 ## Verify
 `make serve`, open http://localhost:8000, check a spoke page, the CV page, and phone width.
