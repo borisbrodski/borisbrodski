@@ -53,7 +53,16 @@
 <a class="skip" href="#main">{{ ui.skip }}</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{{ home }}"><span class="brand-name">{{ site.name }}</span><span class="brand-sub">{{ site.title }}</span></a>
+    <div class="header-bar">
+      <a class="brand" href="{{ home }}"><span class="brand-name">{{ site.name }}</span><span class="brand-sub">{{ site.title }}</span></a>
+      <div class="tools">
+        <nav class="lang" aria-label="{{ ui.language }}">
+          <a href="{{ en_path }}" hreflang="en" lang="en"{% if lang == "en" %} aria-current="true"{% endif %} onclick="try{localStorage.setItem('lang','en')}catch(e){}">EN</a>
+          <a href="{{ de_path }}" hreflang="de" lang="de"{% if lang == "de" %} aria-current="true"{% endif %} onclick="try{localStorage.setItem('lang','de')}catch(e){}">DE</a>
+        </nav>
+        <button class="theme" type="button" aria-label="{{ ui.theme }}" title="{{ ui.theme }}">◐</button>
+      </div>
+    </div>
     <nav class="nav" aria-label="{{ ui.nav_label }}">
       {% for d in site.directions %}
       <a href="{{ prefix }}/{{ d.slug }}/"{% if direction and direction.slug == d.slug %} aria-current="page"{% endif %}>{{ d.nav }}</a>
@@ -61,13 +70,6 @@
       <a href="{{ prefix }}/cv/"{% if is_cv %} aria-current="page"{% endif %}>{{ ui.cv }}</a>
       {% if skills_pdf %}<a class="nav-pdf" href="/{{ skills_pdf }}">{{ ui.skills_pdf }}</a>{% endif %}
     </nav>
-    <div class="tools">
-      <nav class="lang" aria-label="{{ ui.language }}">
-        <a href="{{ en_path }}" hreflang="en" lang="en"{% if lang == "en" %} aria-current="true"{% endif %} onclick="try{localStorage.setItem('lang','en')}catch(e){}">EN</a>
-        <a href="{{ de_path }}" hreflang="de" lang="de"{% if lang == "de" %} aria-current="true"{% endif %} onclick="try{localStorage.setItem('lang','de')}catch(e){}">DE</a>
-      </nav>
-      <button class="theme" type="button" aria-label="{{ ui.theme }}" title="{{ ui.theme }}">◐</button>
-    </div>
   </div>
 </header>
 
