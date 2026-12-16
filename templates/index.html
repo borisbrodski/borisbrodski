@@ -8,16 +8,18 @@
   <h1>{{ site.tagline }}</h1>
   <div class="lead">{{ page.body | safe }}</div>
   <p class="actions">
-    {% if skills_pdf %}<a class="btn" href="/{{ skills_pdf }}">Skills PDF</a>{% endif %}
-    <a class="btn ghost" href="/security/">Security &amp; AI security</a>
-    <a class="btn ghost" href="/cv/">Full CV</a>
+    {% if skills_pdf %}<a class="btn" href="/{{ skills_pdf }}">{{ ui.skills_pdf }}</a>{% endif %}
+    {% for d in site.directions if d.slug == "security" %}
+    <a class="btn ghost" href="{{ prefix }}/security/">{{ d.title }}</a>
+    {% endfor %}
+    <a class="btn ghost" href="{{ prefix }}/cv/">{{ ui.full_cv }}</a>
     <a class="btn ghost" href="https://xtextcasts.org">xtextcasts.org</a>
-    <a class="btn ghost" href="mailto:{{ site.email }}">Get in touch</a>
+    <a class="btn ghost" href="mailto:{{ site.email }}">{{ ui.get_in_touch }}</a>
   </p>
 </section>
 
 <section>
-  <h2>Now</h2>
+  <h2>{{ ui.now }}</h2>
   <div class="cards">
     {% for n in site.now %}
     <article class="card">
@@ -30,21 +32,21 @@
 </section>
 
 <section>
-  <h2>Directions</h2>
-  <p class="muted">Twenty-five years of work, filtered by what you are looking for. Each page shows only the projects, skills and talks that matter for that direction.</p>
+  <h2>{{ ui.directions }}</h2>
+  <p class="muted">{{ ui.directions_intro }}</p>
   <div class="tiles">
     {% for d in site.directions %}
-    <a class="tile" href="/{{ d.slug }}/" style="--accent: {{ d.accent }}">
+    <a class="tile" href="{{ prefix }}/{{ d.slug }}/" style="--accent: {{ d.accent }}">
       <span class="tile-title">{{ d.title }}</span>
       <span class="tile-text">{{ d.short }}</span>
-      <span class="tile-since">since {{ d.since }}</span>
+      <span class="tile-since">{{ ui.since }} {{ d.since }}</span>
     </a>
     {% endfor %}
   </div>
 </section>
 
 <section>
-  <h2>Selected work</h2>
+  <h2>{{ ui.selected_work }}</h2>
   <ul class="projects">
     {% for p in featured %}
     <li class="project">
@@ -61,8 +63,8 @@
 </section>
 
 <section class="contact">
-  <h2>Contact</h2>
-  <p>Freelance senior software architect, based in {{ site.location }}, working remotely and on site in Germany and Europe. Languages: {{ education.languages }}.</p>
+  <h2>{{ ui.contact }}</h2>
+  <p>{{ ui.contact_text.format(location=site.location, languages=education.languages) }}</p>
   <p><a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a> <a class="btn ghost" href="https://github.com/{{ site.github }}">GitHub</a> <a class="btn ghost" href="https://x.com/{{ site.x }}">X</a></p>
 </section>
 {% endblock %}

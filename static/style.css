@@ -68,6 +68,15 @@ p { margin: 0 0 0.9em; }
 }
 .nav a:hover { outline: 1px solid var(--accent); }
 .nav a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); }
+.tools { display: flex; align-items: center; gap: 0.45rem; }
+.lang { display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.lang a {
+  text-decoration: none; color: var(--fg); font-size: 0.75rem; font-weight: 700;
+  padding: 7px 8px; letter-spacing: 0.04em;
+}
+.lang a[aria-current="true"] { background: var(--accent); color: var(--accent-ink); }
+.lang a:hover { text-decoration: none; background: var(--chip); }
+.lang a[aria-current="true"]:hover { background: var(--accent); }
 .theme { background: none; border: 1px solid var(--line); color: var(--fg); border-radius: 999px; width: 34px; height: 34px; cursor: pointer; font-size: 1rem; }
 @media (max-width: 720px) {
   .site-header { position: static; }

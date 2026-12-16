@@ -1,0 +1,51 @@
+- date: 2026-10
+  match_title: "AI: a giant leap — into heaven or hell? An introduction to AI safety"
+  event: "Öffentlicher Vortrag, Vortragsreihe The root of liberty"
+  detail: "57 Min., Russisch · wie LLMs und Agenten funktionieren, das Kontrollproblem (Reward Hacking, der Stopp-Knopf, Korrigierbarkeit), Reasoning-Tokens und Neuralese, AGI und was danach kommt"
+  videos:
+    - {url: "https://youtu.be/OMsONFIx_p8", label: "Russisches Original, 57 Min."}
+    - {url: "https://youtu.be/e-0_39vcfgY", label: "Englisch, KI-synchronisiert, 42 Min."}
+
+- date: ongoing
+  match_title: xtextcasts.org
+  event: Screencasts zu Xtext und Language Engineering
+
+- date: 2015-11-16
+  match_title: Writing tests with Jnario
+  detail: "20 Min., Deutsch"
+
+- date: 2015-03
+  match_title: "Automatisierte Tests, die Spaß machen — Enterprise-Applikationen mit Xtend und Embedded DSLs effektiv testen"
+  detail: Artikel
+
+- date: 2014-11-24
+  match_title: Write scalable enterprise application tests with Xfactory
+  detail: "20 Min., Deutsch"
+
+- date: 2014-10-29
+  match_title: Write cool scalable enterprise application tests with Xtend & embedded DSLs
+  detail: "35 Min., Englisch"
+
+- date: 2014-06-10
+  match_title: Pay your taxes with Xtext
+  detail: "20 Min., Deutsch"
+
+- date: 2014-06-02
+  match_title: Pay your taxes with Xtext
+  detail: "20 Min., Deutsch"
+
+- date: 2014-05-28
+  match_title: Pay your taxes with Xtext — a case study
+  detail: "30 Min., Englisch"
+
+- date: 2013-12-12
+  match_title: Boost JUnit tests with Xtend
+  detail: "20 Min., Deutsch"
+
+- date: 2013-11-18
+  match_title: Boost JUnit tests with Xtend and JMockit
+  detail: "20 Min., Englisch"
+
+- date: 2013-06-17
+  match_title: Test-driven development with Jnario
+  detail: "20 Min., Deutsch"

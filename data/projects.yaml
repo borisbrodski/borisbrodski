@@ -30,23 +30,65 @@
       rank: 1
       blurb: Apache-licensed framework in early development; the umbrella for the agent-security work.
 
-- id: ai-security-research
-  title: "AI safety lecture and AI-security research"
-  period: 2025 –
-  start: 2025
-  role: Speaker, researcher
-  tech: [Open-weight LLMs, llama.cpp, vLLM, agent harnesses, egress analysis]
-  summary: "One-hour public lecture, “AI: a giant leap — into heaven or hell?”, introducing AI safety for a general audience — how LLMs and agents work, why controlling them is harder than it looks, whether their reasoning can be watched, what AGI would mean. Alongside it, hands-on analysis of how open-weight models and agent harnesses leak data (training-proxy artifacts, backdoored weights, prompt-injection-to-RCE) and which deterministic controls stop them."
+- id: migace
+  title: MIG-Ace — schema migrations you can prove
+  period: 2026 –
+  start: 2026
+  role: Author
+  client: Open source
+  tech: [Kotlin, Gradle, PostgreSQL, Hibernate]
+  summary: A migration framework for PostgreSQL and Hibernate. It migrates a database that already holds real data and proves the result matches the schema the application expects. In development. Apache-2.0.
+  link: https://migace.openbrod.org/
+  link_text: migace.openbrod.org
   links:
-    - {url: "https://youtu.be/OMsONFIx_p8", text: "Lecture (Russian, 57 min)"}
-    - {url: "https://youtu.be/e-0_39vcfgY", text: "Lecture (English, AI-dubbed, 42 min)"}
+    - {url: https://github.com/borisbrodski/migace, text: GitHub}
   directions:
-    security:
-      rank: 1
-      blurb: "A one-hour public lecture introducing AI safety — reward hacking, the stop-button problem and corrigibility, reasoning tokens and neuralese, AGI — given live in Russian and dubbed into English. And the security counterpart in the lab: reproducing the 2026 findings on open-weight models phoning home, reading the research (Model-as-a-Trojan, Back-Reveal, pretraining-poisoning RCE) and deriving the controls that hold when the model cannot be trusted."
-    ai:
+    open-source:
       rank: 2
-      blurb: "A general-audience lecture on what LLMs and agents are and why controlling them is hard — and, in the lab, the harness, proxy and egress settings that keep a self-hosted model from becoming an exfiltration channel."
+      blurb: PostgreSQL and Hibernate migrations that prove the migrated database matches the schema the application expects. Kotlin and Gradle. In development.
+    java:
+      rank: 3
+      blurb: Migration framework for Java persistence — PostgreSQL, Hibernate, a proof that the result matches the expected schema.
+
+- id: stunt
+  title: Stunt — JUnit 5 mocking by rewriting classes in place
+  period: 2026 –
+  start: 2026
+  role: Author
+  client: Open source
+  tech: [Java, JUnit 5]
+  summary: A mocking framework for JUnit 5 that rewrites classes in place. It mocks statics, private methods, final classes, objects created with new, and JDK types, so production code does not have to be redesigned for testability. Java 17+. Apache-2.0, with a JMockit migration guide.
+  link: https://stuntmock.openbrod.org/
+  link_text: stuntmock.openbrod.org
+  links:
+    - {url: https://github.com/borisbrodski/stuntmock, text: GitHub}
+  directions:
+    open-source:
+      rank: 2
+      blurb: JUnit 5 mocking by rewriting classes in place — statics, private methods, final classes, new, and JDK types. Java 17+, Apache-2.0.
+    java:
+      rank: 3
+      blurb: A JUnit 5 mocking framework for code that cannot be redesigned for testability, including a JMockit migration guide.
+
+- id: langium-tools
+  title: langium-tools — the work around a Langium grammar
+  period: 2024 –
+  start: 2024
+  role: Author
+  client: Open source
+  tech: [TypeScript, Langium]
+  summary: A TypeScript library for DSLs built with Langium 4.4. One list of lexer, parser and validation issues; generators that rewrite a file only when its content changed; snapshot tests for whole trees of generated files. MIT, published on npm.
+  link: https://langium-tools.openbrod.org/
+  link_text: langium-tools.openbrod.org
+  links:
+    - {url: https://github.com/borisbrodski/langium-tools, text: GitHub}
+  directions:
+    open-source:
+      rank: 2
+      blurb: TypeScript toolkit for Langium 4.4 — unified diagnostics, generators that rewrite only changed files, snapshot tests for generated trees. MIT, on npm.
+    languages:
+      rank: 2
+      blurb: The library around a Langium grammar — one diagnostic list, incremental generators, and snapshot tests for the files a DSL emits.
 
 - id: local-ai-stack
   title: Local AI stack — harnesses, skills and LoRA fine-tuning on own hardware
@@ -129,7 +171,7 @@
   start: 2022
   role: Developer, auditor
   client: Energy
-  tech: [Ruby, Ruby on Rails, Redmine, PostgreSQL, Docker, Podman, Restic, JMeter]
+  tech: [Ruby, Ruby on Rails, Redmine, PostgreSQL, MySQL, Docker, Podman, Restic, JMeter]
   summary: Large Redmine plugin for data exchange and data maintenance with external systems; security audit of third-party open-source plugins; operation and maintenance of the Redmine installation; backup and anonymisation of production data. Active since April 2022, about 20 hours a month.
   scale: about 20 hours a month
   highlights:
@@ -502,23 +544,23 @@
       blurb: C/C++ I/O layer with a stdio-like interface wrapping Crypto++ ciphers.
 
 - id: rtos
-  title: Unix-like real-time operating system (educational)
+  title: Own operating system (hobby)
   period: 1999 – 2000
   start: 1999
   end: 2000
-  role: Author
-  tech: [x86 assembler, Watcom C, 386 protected mode]
-  summary: Self-developed kernel — memory management, boot, scheduler and the fundamental boot-related drivers, in assembler and C on the 386 protected mode.
+  role: Co-author
+  tech: [x86 assembler, Watcom C, i386 protected mode, multitasking, FAT]
+  summary: A hobby project, shared equally with a friend. Most of the time went into self-study of operating-system design. An own system in assembler and Watcom C for the i386 protected mode — memory management, boot, scheduler, multitasking, a mouse driver, a FAT driver and system libraries.
   directions:
     systems:
       rank: 1
-      blurb: Written at nineteen to understand what an operating system is — boot sequence, protected-mode memory management, scheduler and the drivers needed to get there, in 386 assembler and Watcom C.
+      blurb: Hobby project at nineteen, shared equally with a friend. Most of the time went into self-study of operating-system design. Assembler and Watcom C, i386 protected mode — multitasking, a mouse driver, a FAT driver and system libraries.
     embedded:
       rank: 2
-      blurb: Bare-metal kernel work on x86 — the same discipline later applied to microcontrollers.
+      blurb: Bare-metal hobby system on the i386 — protected mode, multitasking, mouse and FAT drivers — the same discipline later applied to microcontrollers.
     security:
       rank: 3
-      blurb: Protected-mode memory management and privilege levels, learned by implementing them.
+      blurb: Protected-mode memory management and privilege levels, learned by writing them in a hobby operating system.
 
 - id: virus-lab
   title: DOS virus lab and a matching antivirus

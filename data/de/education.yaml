@@ -1,0 +1,22 @@
+career:
+  - period: 2011 –
+    text: Freiberuflicher Senior Software Architect — seit 2012 Chefarchitekt in Software für die Steuerverwaltung; parallel KI, Sicherheit und Open Source.
+  - period: 2007 – 2011
+    text: Steria Mummert Consulting, Public Services — Berater, ab 2011 Senior Consultant. Java-EE-Projekte im öffentlichen Sektor, Architekturentwürfe, Coaching.
+  - period: 2001 – 2007
+    text: Softwareentwickler bei einem Hersteller von Bank- und Immobilien-Software — kryptographische Schicht, die Sprache IDScript, hardwaregebundene Lizenzen.
+  - period: 1997 – 2000
+    text: "Anfänge: Finalist der IX. Gesamtrussischen Informatik-Olympiade (4. von etwa 100, Sankt Petersburg 1997); ein DOS-Virenlabor und ein Antivirus, halb Ausbildung, halb beruflich. Daneben ein Hobby-Betriebssystem in Assembler und Watcom C, gemeinsam mit einem Freund."
+education:
+  - period: 2001 – 2007
+    text: "**Diplom-Informatiker, TU Dortmund** — Schwerpunkt *Sicherheit und Verifikation*, Nebenfach Physik, Gesamtnote *sehr gut* (1,5)."
+  - period: 2018 – 2019
+    text: Deep Learning Specialization (deeplearning.ai, fünf Kurse) und Reinforcement Learning (Coursera).
+  - period: 2019 – 2026
+    text: MIT 18.650 Statistics for Applications (online), 2026 wiederholt.
+  - period: 2011
+    text: Zertifizierter SOPERA Developer und Administrator (SOA-Plattform).
+  - period: 1997
+    text: "IX. Gesamtrussische Informatik-Olympiade, Sankt Petersburg — 4. von etwa 100 Finalisten ([Ergebnisliste](https://neerc.ifmo.ru/school/archive/1996-1997/ru-olymp-roi-1997-standings.html)), nach dem Sieg in der Moskauer Runde."
+languages: "Englisch (fließend), Deutsch (nahezu muttersprachlich, 26 Jahre in Deutschland), Russisch (Muttersprache), Französisch (Anfänger)"
+beyond: "Einrad — 26-Zoll-Reiseeinrad, Ultimate Wheel, ehrenamtlicher Trainer an einem Gymnasium. Segeln (SKS), Wakeboard, Tauchen (AOWD), Kung-Fu, Ski und Snowboard, Schach, Poolbillard."

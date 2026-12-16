@@ -3,7 +3,7 @@ title: Java enterprise
 lead: Chief architect of a tax-administration backend since 2012 — JBoss EAP, Hibernate, SOAP, Eclipse RCP and Vaadin, 25+ engineers — on top of fifteen years of Java EE in insurance, energy and public-sector projects of up to 40 people.
 description: Boris Brodski — Java enterprise architect; chief architect on the KONSENS tax platform since 2012, JBoss EAP/WildFly, Hibernate, JMS, Eclipse RCP, Vaadin, TDD, coaching large teams.
 pitch:
-  - "**Architecture authority, long term.** Eleven years as chief architect of one platform — design decisions that had to survive a decade of change."
+  - "**Architecture authority, long term.** Chief architect of one platform since 2012 — design decisions that had to survive a decade of change."
   - "**Deep stack.** JBoss 4 to EAP 7 and WildFly, Hibernate/JPA since 2005, JMS, SOAP, JAAS/Elytron, Eclipse RCP and SWT, Vaadin, Maven and Gradle."
   - "**Teams, not just code.** Coached 25+ engineers; team lead in a 40-person project; Java EE coach for customer teams."
   - "**Tested and automated.** TDD since 2011, Puppet infrastructure as code, Kubernetes and Podman for the environments around the platform."

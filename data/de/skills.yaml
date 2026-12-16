@@ -1,0 +1,44 @@
+Security: Sicherheit
+"AI & machine learning": KI und maschinelles Lernen
+"Languages & DSLs": Sprachen und DSLs
+Infrastructure: Infrastruktur
+"Systems & embedded": Systeme und Embedded
+"Security-conscious design": Sicherheitsbewusster Entwurf
+"AI security — trojaned models, agent sandboxing, egress control": "KI-Sicherheit — trojanisierte Modelle, Agent-Sandboxing, Ausgangskontrolle"
+"AI security": KI-Sicherheit
+"Cryptography: ciphers (AES, RSA, DES)": "Kryptographie: Verfahren (AES, RSA, DES)"
+Cryptography: Kryptographie
+"Public-key infrastructure (PKI)": Public-Key-Infrastruktur (PKI)
+"Network security": Netzwerksicherheit
+"Reverse engineering: x86 disassembly, OllyDbg, assembler-level debugging": "Reverse Engineering: x86-Disassembly, OllyDbg, Debugging auf Assembler-Ebene"
+"Reverse engineering (x86, OllyDbg)": Reverse Engineering (x86, OllyDbg)
+"Java bytecode analysis & injection": Java-Bytecode-Analyse und Injection
+"Copy protection & licensing": Hardwaregebundene Lizenzen und Lizenzierung
+"Container hardening: gVisor, Firecracker, seccomp, network policy": "Container-Härtung: gVisor, Firecracker, seccomp, Netzwerkrichtlinien"
+"Container hardening": Container-Härtung
+"Supervised learning & computer vision (OpenCV)": Überwachtes Lernen und Computer Vision (OpenCV)
+"Supervised learning / vision": Überwachtes Lernen / Vision
+"LoRA fine-tuning of open-weight LLMs": LoRA-Feintuning offener Sprachmodelle
+"LoRA fine-tuning": LoRA-Feintuning
+"Local inference (llama.cpp, vLLM) & agent harnesses": Lokale Inferenz (llama.cpp, vLLM) und Agent-Harnesses
+"Local LLMs & agent harnesses": Lokale LLMs und Agent-Harnesses
+"Agent skill & MCP tool development": Entwicklung von Agent-Skills und MCP-Werkzeugen
+"Agent skills & MCP tools": Agent-Skills und MCP-Werkzeuge
+"Reinforcement learning": Bestärkendes Lernen
+"Statistics / R": Statistik / R
+"Parser, compiler & DSL design": Entwurf von Parsern, Compilern und DSLs
+"Interpreter & bytecode VM design": Entwurf von Interpretern und Bytecode-VMs
+"Model-driven architecture (MDA / MDSD)": Modellgetriebene Architektur (MDA / MDSD)
+"Model-driven development": Modellgetriebene Entwicklung
+"Regular expressions": Reguläre Ausdrücke
+"Test-driven development, JUnit": "Testgetriebene Entwicklung, JUnit"
+"SOA / microservices": SOA / Microservices
+"Aspect-oriented design (AspectJ)": Aspektorientierter Entwurf (AspectJ)
+"TCP/IP and related protocols": TCP/IP und verwandte Protokolle
+"C++ metaprogramming": C++-Metaprogrammierung
+"Cross-platform builds (Linux, macOS, Windows, ARM)": "Plattformübergreifende Builds (Linux, macOS, Windows, ARM)"
+"Cross-platform builds": Plattformübergreifende Builds
+"x86 assembler, 386 protected mode": "x86-Assembler, 386-Protected-Mode"
+"x86 assembler": x86-Assembler
+"PIC microcontroller assembler": PIC-Mikrocontroller-Assembler
+"Blender (modelling, animation, shaders)": "Blender (Modelling, Animation, Shader)"

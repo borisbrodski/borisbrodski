@@ -1,0 +1,75 @@
+en:
+  skip: Skip to content
+  nav_label: Directions
+  cv: CV
+  full_cv: Full CV
+  skills_pdf: Skills PDF
+  language: Language
+  theme: Toggle colour theme
+  footer_note: Built from plain data files with a Python script —
+  source: source
+  now: Now
+  directions: Directions
+  directions_intro: Twenty-five years of work, filtered by what you are looking for. Each page shows only the projects, skills and talks that matter for that direction.
+  since: since
+  selected_work: Selected work
+  contact: Contact
+  contact_text: "Freelance senior software architect, based in {location}, working remotely and on site in Germany and Europe. Languages: {languages}."
+  get_in_touch: Get in touch
+  relevant_work: Relevant work
+  skills_heading: Skills in this direction
+  of_five: of 5
+  talks: Talks & writing
+  related: Related directions
+  cv_kicker: curriculum vitae
+  cv_description: "Full chronological CV of {name}: projects since 2001, skills, talks, education."
+  career: Career
+  projects_heading: Projects, newest first
+  skills_timeline: Skills timeline
+  timeline_label: Skills timeline
+  education: Education & awards
+  talks_pubs: Talks & publications
+  languages_beyond: Languages & beyond code
+  video: video
+  slides: slides
+  not_found_title: 404 — nothing here
+  not_found_before: The page moved or never existed. Try one of the directions above, or the
+  not_found_cv: full CV
+
+de:
+  skip: Zum Inhalt
+  nav_label: Richtungen
+  cv: Lebenslauf
+  full_cv: Gesamter Lebenslauf
+  skills_pdf: Skills-PDF
+  language: Sprache
+  theme: Farbschema umschalten
+  footer_note: Erzeugt aus einfachen Datendateien mit einem Python-Skript —
+  source: Quelltext
+  now: Aktuell
+  directions: Richtungen
+  directions_intro: Fünfundzwanzig Jahre Arbeit, gefiltert nach dem, was Sie suchen. Jede Seite zeigt nur die Projekte, Fähigkeiten und Vorträge, die zu dieser Richtung gehören.
+  since: seit
+  selected_work: Ausgewählte Arbeiten
+  contact: Kontakt
+  contact_text: "Freiberuflicher Senior Software Architect in {location}, remote und vor Ort in Deutschland und Europa. Sprachen: {languages}."
+  get_in_touch: Kontakt
+  relevant_work: Passende Arbeiten
+  skills_heading: Fähigkeiten in dieser Richtung
+  of_five: von 5
+  talks: Vorträge und Texte
+  related: Verwandte Richtungen
+  cv_kicker: Lebenslauf
+  cv_description: "Chronologischer Lebenslauf von {name}: Projekte seit 2001, Fähigkeiten, Vorträge, Ausbildung."
+  career: Werdegang
+  projects_heading: Projekte, die neuesten zuerst
+  skills_timeline: Fähigkeiten im Zeitverlauf
+  timeline_label: Fähigkeiten im Zeitverlauf
+  education: Ausbildung und Auszeichnungen
+  talks_pubs: Vorträge und Veröffentlichungen
+  languages_beyond: Sprachen und darüber hinaus
+  video: Video
+  slides: Folien
+  not_found_title: 404 — diese Seite gibt es nicht
+  not_found_before: Die Seite wurde verschoben oder hat nie existiert. Eine der Richtungen oben, oder der
+  not_found_cv: gesamte Lebenslauf

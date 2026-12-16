@@ -1,0 +1,54 @@
+title: Softwarearchitekt · KI-Sicherheit
+tagline: Sicherheit vom Transistor bis zum Modell.
+intro_short: Freiberuflicher Senior Software Architect in Düsseldorf — 25 Jahre von Kryptographie und Betriebssystemen bis zu Java-Enterprise-Plattformen und KI-Sicherheit.
+location: Düsseldorf
+now:
+  - title: KI-Sicherheit
+    text: Ein öffentlicher Einführungsvortrag zur KI-Sicherheit (Russisch, mit englischer Fassung); praktische Untersuchung trojanisierter Open-Weight-Modelle und von Datenabfluss durch Agenten; Torhaus — ein sicherer Host für nicht vertrauenswürdige KI-Agenten.
+    link: /security/
+    link_text: Sicherheit und KI-Sicherheit →
+  - title: Lokale KI, durchgängig
+    text: Vision-Modelle von der Datenerhebung bis zur Anwendung beim Kunden; LoRA-Feintuning und Agent-Harnesses auf selbst betriebenen Modellen; Skills für Coding-Agenten.
+    link: /ai/
+    link_text: KI und maschinelles Lernen →
+  - title: Architektur im Großen
+    text: Seit 2012 Chefarchitekt einer Java-EE-Plattform der öffentlichen Hand mit 25+ Ingenieuren; Kubernetes, Podman und Puppet für die Infrastruktur darum herum.
+    link: /java/
+    link_text: Java Enterprise →
+directions:
+  - slug: security
+    nav: Sicherheit
+    title: Sicherheit und KI-Sicherheit
+    short: Kryptographie, Reverse Engineering, gehärtete Architekturen — und jetzt die Sicherheit von KI-Modellen und Agenten.
+  - slug: ai
+    nav: KI
+    title: KI und maschinelles Lernen
+    short: Vision-Modelle von null bis zum Produkt, Handelsmodelle, LoRA-Feintuning, lokale Agent-Harnesses.
+  - slug: languages
+    nav: Sprachen
+    title: Programmiersprachen und DSLs
+    short: Compiler, Interpreter, Xtext und Langium, modellgetriebene Entwicklung, xtextcasts.org.
+  - slug: java
+    nav: Java EE
+    title: Java Enterprise
+    short: Chefarchitekt einer Plattform für die Steuerverwaltung; JBoss EAP, Hibernate, Eclipse RCP, Vaadin; Coaching großer Teams.
+  - slug: django
+    nav: Django
+    title: Python und Django
+    short: Django-Webanwendungen, Python-Werkzeuge, Python–C++-Brücken, Blender-Skripting.
+  - slug: rails
+    nav: Rails
+    title: Ruby on Rails
+    short: Redmine-Plugin-Suiten, Audits und Betrieb; Rails seit 2010, Ruby seit 2008, Puppet.
+  - slug: embedded
+    nav: Embedded
+    title: Mikrocontroller und IoT
+    short: PIC-Assembler und C++, Arduino, Bluetooth LE, Hardware, die die Software respektieren muss.
+  - slug: systems
+    nav: Systeme
+    title: Systeme und C/C++
+    short: Ein Hobby-Betriebssystem mit 19, JNI-Bindungen, plattformübergreifende C++-Builds, Python–C++-Brücken.
+  - slug: open-source
+    nav: Open Source
+    title: Open Source
+    short: 7-Zip-JBinding, Stunt, langium-tools, MIG-Ace, Redmine-Plugins und Torhaus — alles unter openbrod.org.

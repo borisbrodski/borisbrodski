@@ -1,17 +1,16 @@
 {% extends "base.html" %}
 {% set is_cv = true %}
-{% block title %}CV — {{ site.name }}{% endblock %}
-{% block description %}Full chronological CV of {{ site.name }}: projects since 2001, skills, talks, education.{% endblock %}
-{% block canonical %}cv/{% endblock %}
+{% block title %}{{ ui.cv }} — {{ site.name }}{% endblock %}
+{% block description %}{{ ui.cv_description.format(name=site.name) }}{% endblock %}
 
 {% block content %}
 <section class="hero">
-  <p class="kicker">{{ site.name }} · curriculum vitae</p>
+  <p class="kicker">{{ site.name }} · {{ ui.cv_kicker }}</p>
   <h1>{{ page.title or "Curriculum vitae" }}</h1>
   {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
   {% if skills_pdf %}
   <p class="actions">
-    <a class="btn" href="/{{ skills_pdf }}">Skills PDF</a>
+    <a class="btn" href="/{{ skills_pdf }}">{{ ui.skills_pdf }}</a>
   </p>
   {% endif %}
 </section>
@@ -19,14 +18,14 @@
 {% if page.body %}<section class="prose">{{ page.body | safe }}</section>{% endif %}
 
 <section>
-  <h2>Career</h2>
+  <h2>{{ ui.career }}</h2>
   <ul class="plain">
     {% for e in education.career %}<li><span class="period">{{ e.period }}</span> {{ e.text }}</li>{% endfor %}
   </ul>
 </section>
 
 <section>
-  <h2>Projects, newest first</h2>
+  <h2>{{ ui.projects_heading }}</h2>
   <ul class="projects compact">
     {% for p in projects %}
     <li class="project" id="{{ p.id }}">
@@ -44,7 +43,7 @@
 </section>
 
 <section>
-  <h2>Skills timeline</h2>
+  <h2>{{ ui.skills_timeline }}</h2>
   <div class="timeline-wrap">{{ timeline | safe }}</div>
   <div class="skill-groups">
     {% for g in skills %}
@@ -52,7 +51,7 @@
       <h3>{{ g.name }}</h3>
       <ul class="skills">
         {% for s in g.skills %}
-        <li><span class="stars" aria-label="{{ s.level }} of 5">{{ "★" * s.level }}{{ "☆" * (5 - s.level) }}</span> {{ s.name }} <span class="years">{{ s.start }}–{{ s.end or "" }}</span></li>
+        <li><span class="stars" aria-label="{{ s.level }} {{ ui.of_five }}">{{ "★" * s.level }}{{ "☆" * (5 - s.level) }}</span> {{ s.name }} <span class="years">{{ s.start }}–{{ s.end or "" }}</span></li>
         {% endfor %}
       </ul>
     </div>
@@ -61,21 +60,21 @@
 </section>
 
 <section>
-  <h2>Education &amp; awards</h2>
+  <h2>{{ ui.education }}</h2>
   <ul class="plain">
     {% for e in education.education %}<li><span class="period">{{ e.period }}</span> {{ e.text | md | safe }}</li>{% endfor %}
   </ul>
 </section>
 
 <section>
-  <h2>Talks &amp; publications</h2>
+  <h2>{{ ui.talks_pubs }}</h2>
   <ul class="talks">
     {% for t in talks %}{% include "_talk.html" %}{% endfor %}
   </ul>
 </section>
 
 <section>
-  <h2>Languages &amp; beyond code</h2>
+  <h2>{{ ui.languages_beyond }}</h2>
   <p>{{ education.languages }}.</p>
   <p class="muted">{{ education.beyond }}</p>
 </section>

@@ -1,8 +1,18 @@
 {% extends "base.html" %}
-{% block title %}Not found — {{ site.name }}{% endblock %}
+{% block title %}{{ ui.not_found_title }} — {{ site.name }}{% endblock %}
 {% block content %}
-<section class="hero">
-  <h1>404 — nothing here</h1>
-  <p class="lead">The page moved or never existed. Try one of the directions above, or the <a href="/cv/">full CV</a>.</p>
+<section class="hero" id="not-found">
+  <h1>{{ ui.not_found_title }}</h1>
+  <p class="lead">{{ ui.not_found_before }} <a href="{{ prefix }}/cv/">{{ ui.not_found_cv }}</a>.</p>
 </section>
+<script>
+  /* GitHub Pages serves this file for unknown /de/ paths too. Swap the sentence when the URL is German. */
+  if (location.pathname === "/de" || location.pathname.indexOf("/de/") === 0) {
+    document.documentElement.lang = "de";
+    var box = document.getElementById("not-found");
+    box.querySelector("h1").textContent = {{ ui_de.not_found_title | tojson }};
+    box.querySelector(".lead").innerHTML = {{ (ui_de.not_found_before ~ ' <a href="/de/cv/">' ~ ui_de.not_found_cv ~ '</a>.') | tojson }};
+    document.title = {{ (ui_de.not_found_title ~ " — " ~ site.name) | tojson }};
+  }
+</script>
 {% endblock %}

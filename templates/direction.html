@@ -1,11 +1,9 @@
 {% extends "base.html" %}
 {% block title %}{{ direction.title }} — {{ site.name }}{% endblock %}
 {% block description %}{{ page.description or direction.short }}{% endblock %}
-{% block canonical %}{{ direction.slug }}/{% endblock %}
-
 {% block content %}
 <section class="hero direction" style="--accent: {{ direction.accent }}">
-  <p class="kicker">{{ site.name }} · {{ direction.nav }} · since {{ direction.since }}</p>
+  <p class="kicker">{{ site.name }} · {{ direction.nav }} · {{ ui.since }} {{ direction.since }}</p>
   <h1>{{ page.title or direction.title }}</h1>
   {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
   {% if page.pitch %}
@@ -14,8 +12,8 @@
   </ul>
   {% endif %}
   <p class="actions">
-    {% if skills_pdf %}<a class="btn" href="/{{ skills_pdf }}">Skills PDF</a>{% endif %}
-    <a class="btn ghost" href="mailto:{{ site.email }}?subject={{ direction.nav | urlencode }}">Get in touch</a>
+    {% if skills_pdf %}<a class="btn" href="/{{ skills_pdf }}">{{ ui.skills_pdf }}</a>{% endif %}
+    <a class="btn ghost" href="mailto:{{ site.email }}?subject={{ direction.nav | urlencode }}">{{ ui.get_in_touch }}</a>
   </p>
 </section>
 
@@ -27,7 +25,7 @@
 
 {% if projects %}
 <section>
-  <h2>Relevant work</h2>
+  <h2>{{ ui.relevant_work }}</h2>
   <ul class="projects">
     {% for p in projects %}
     <li class="project{% if p.rank == 1 %} primary{% endif %}">
@@ -47,7 +45,7 @@
 
 {% if skills %}
 <section>
-  <h2>Skills in this direction</h2>
+  <h2>{{ ui.skills_heading }}</h2>
   <div class="timeline-wrap">{{ timeline | safe }}</div>
   <div class="skill-groups">
     {% for g in skills %}
@@ -55,7 +53,7 @@
       <h3>{{ g.name }}</h3>
       <ul class="skills">
         {% for s in g.skills %}
-        <li><span class="stars" aria-label="{{ s.level }} of 5">{{ "★" * s.level }}{{ "☆" * (5 - s.level) }}</span> {{ s.name }} <span class="years">{{ s.start }}–{{ s.end or "" }}</span></li>
+        <li><span class="stars" aria-label="{{ s.level }} {{ ui.of_five }}">{{ "★" * s.level }}{{ "☆" * (5 - s.level) }}</span> {{ s.name }} <span class="years">{{ s.start }}–{{ s.end or "" }}</span></li>
         {% endfor %}
       </ul>
     </div>
@@ -66,7 +64,7 @@
 
 {% if talks %}
 <section>
-  <h2>Talks &amp; writing</h2>
+  <h2>{{ ui.talks }}</h2>
   <ul class="talks">
     {% for t in talks %}{% include "_talk.html" %}{% endfor %}
   </ul>
@@ -75,8 +73,8 @@
 
 {% if related %}
 <section class="related">
-  <h2>Related directions</h2>
-  <p>{% for r in related %}<a class="chip" href="/{{ r.slug }}/">{{ r.title }}</a>{% endfor %}</p>
+  <h2>{{ ui.related }}</h2>
+  <p>{% for r in related %}<a class="chip" href="{{ prefix }}/{{ r.slug }}/">{{ r.title }}</a>{% endfor %}</p>
 </section>
 {% endif %}
 {% endblock %}

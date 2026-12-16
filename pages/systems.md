@@ -1,9 +1,9 @@
 ---
 title: Systems & C/C++
-lead: From an operating-system kernel written at 19 to a JNI library compiled for six platform/architecture combinations and used worldwide — C and C++ where it has to be correct, portable and fast.
-description: Boris Brodski — systems programmer; C/C++ since 1999, JNI (7-Zip-JBinding), cross-platform CMake builds, Python–C++ bridges, interpreters and bytecode VMs, x86 kernel work.
+lead: From a hobby operating system written at 19 to a JNI library compiled for six platform/architecture combinations and used worldwide — C and C++ where it has to be correct, portable and fast.
+description: Boris Brodski — systems programmer; C/C++ since 1999, JNI (7-Zip-JBinding), cross-platform CMake builds, Python–C++ bridges, interpreters and bytecode VMs, an own i386 operating system.
 pitch:
-  - "**Kernel to library.** Unix-like RTOS kernel in 386 assembler and C (1999); 7-Zip-JBinding, a JNI library in production since 2007."
+  - "**Kernel to library.** Own operating system in assembler and Watcom C, i386 protected mode (1999) — multitasking, mouse and FAT drivers, system libraries. 7-Zip-JBinding, a JNI library in production since 2007."
   - "**Portable by construction.** Linux, macOS, Windows, 32/64 bit, ARM — CMake, CTest, GCC, MinGW, one test suite everywhere."
   - "**Language runtimes.** Interpreter and bytecode VM for IDScript; C ↔ script and Python ↔ C++ bridges."
   - "**Modern C++.** Template metaprogramming where it buys safety, plain C where it buys clarity."
@@ -18,7 +18,7 @@ A Python ↔ C++ bridge for a CAD manufacturer across several interpreter versio
 
 ## Where it started
 
-A Unix-like real-time kernel in 386 assembler and Watcom C in 1999 — boot, protected-mode memory management, scheduler, drivers — written to find out what an operating system is.
+In 1999, with a friend, half and half: an own operating system in assembler and Watcom C for the i386 protected mode. Multitasking, a mouse driver, a FAT driver and the system libraries, on top of memory management, boot and a scheduler. It was a hobby project, not part of any course. Most of the time went into teaching myself operating-system design.
 
 ## What I do for clients
 

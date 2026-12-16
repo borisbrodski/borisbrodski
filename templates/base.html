@@ -1,8 +1,34 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  /* Language: an explicit EN/DE click wins. With no choice yet, a German browser opens /de/. */
+  (function () {
+    var stored = null;
+    try { stored = localStorage.getItem("lang"); } catch (e) {}
+    var path = location.pathname;
+    if (/\.(pdf|svg|css|js|png|jpe?g|ico|txt|xml)$/i.test(path)) return;
+    var onDe = path === "/de" || path.indexOf("/de/") === 0;
+    function toDe(p) {
+      if (p === "/" || p === "") return "/de/";
+      if (p.charAt(p.length - 1) !== "/" && p.indexOf(".") < 0) p += "/";
+      return "/de" + p;
+    }
+    function toEn(p) {
+      return p.replace(/^\/de(?=\/|$)/, "") || "/";
+    }
+    var target = null;
+    if (stored === "de" && !onDe) target = toDe(path);
+    else if (stored === "en" && onDe) target = toEn(path);
+    else if (!stored && !onDe) {
+      var navLang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+      if (/^de\b/i.test(navLang)) target = toDe(path);
+    }
+    if (target && target !== path) location.replace(target + location.search + location.hash);
+  })();
+</script>
 <title>{% block title %}{{ site.name }}{% endblock %}</title>
 <meta name="description" content="{% block description %}{{ site.tagline }}{% endblock %}">
 <meta name="author" content="{{ site.name }}">
@@ -12,7 +38,10 @@
 <meta property="og:title" content="{{ self.title() }}">
 <meta property="og:description" content="{{ self.description() }}">
 <meta property="og:site_name" content="{{ site.domain }}">
-<link rel="canonical" href="https://{{ site.domain }}/{% block canonical %}{% endblock %}">
+<link rel="canonical" href="https://{{ site.domain }}{{ canonical_path }}">
+<link rel="alternate" hreflang="en" href="https://{{ site.domain }}{{ en_path }}">
+<link rel="alternate" hreflang="de" href="https://{{ site.domain }}{{ de_path }}">
+<link rel="alternate" hreflang="x-default" href="https://{{ site.domain }}{{ en_path }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <script>
@@ -21,18 +50,24 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{{ ui.skip }}</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><span class="brand-name">{{ site.name }}</span><span class="brand-sub">{{ site.title }}</span></a>
-    <nav class="nav" aria-label="Directions">
+    <a class="brand" href="{{ home }}"><span class="brand-name">{{ site.name }}</span><span class="brand-sub">{{ site.title }}</span></a>
+    <nav class="nav" aria-label="{{ ui.nav_label }}">
       {% for d in site.directions %}
-      <a href="/{{ d.slug }}/"{% if direction and direction.slug == d.slug %} aria-current="page"{% endif %}>{{ d.nav }}</a>
+      <a href="{{ prefix }}/{{ d.slug }}/"{% if direction and direction.slug == d.slug %} aria-current="page"{% endif %}>{{ d.nav }}</a>
       {% endfor %}
-      <a href="/cv/"{% if is_cv %} aria-current="page"{% endif %}>CV</a>
-      {% if skills_pdf %}<a class="nav-pdf" href="/{{ skills_pdf }}">Skills PDF</a>{% endif %}
+      <a href="{{ prefix }}/cv/"{% if is_cv %} aria-current="page"{% endif %}>{{ ui.cv }}</a>
+      {% if skills_pdf %}<a class="nav-pdf" href="/{{ skills_pdf }}">{{ ui.skills_pdf }}</a>{% endif %}
     </nav>
-    <button class="theme" type="button" aria-label="Toggle colour theme" title="Toggle theme">◐</button>
+    <div class="tools">
+      <nav class="lang" aria-label="{{ ui.language }}">
+        <a href="{{ en_path }}" hreflang="en" lang="en"{% if lang == "en" %} aria-current="true"{% endif %} onclick="try{localStorage.setItem('lang','en')}catch(e){}">EN</a>
+        <a href="{{ de_path }}" hreflang="de" lang="de"{% if lang == "de" %} aria-current="true"{% endif %} onclick="try{localStorage.setItem('lang','de')}catch(e){}">DE</a>
+      </nav>
+      <button class="theme" type="button" aria-label="{{ ui.theme }}" title="{{ ui.theme }}">◐</button>
+    </div>
   </div>
 </header>
 
@@ -43,7 +78,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <p><strong>{{ site.name }}</strong> · {{ site.location }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="https://github.com/{{ site.github }}">GitHub</a> · <a href="https://x.com/{{ site.x }}">X</a> · <a href="{{ site.opensource_hub }}">openbrod.org</a></p>
-    <p class="muted">© {{ year }} {{ site.name }}. Built from plain data files with a 150-line Python script — <a href="https://github.com/{{ site.github }}/{{ site.github }}">source</a>.</p>
+    <p class="muted">© {{ year }} {{ site.name }}. {{ ui.footer_note }} <a href="https://github.com/{{ site.github }}/{{ site.github }}">{{ ui.source }}</a>.</p>
   </div>
 </footer>
 <script>

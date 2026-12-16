@@ -1,0 +1,385 @@
+- id: torhaus
+  title: "Torhaus — ein sicherer Host für nicht vertrauenswürdige KI-Agenten"
+  role: "Gründer, Architekt"
+  client: Open Source
+  summary: "Framework, das beliebige KI-Agenten-Harnesses in vom Kernel erzwungenen Compartments ausführt, mit Default-Deny-Egress, einem Credential-Broker und einem manipulationssicheren Audit-Log — entworfen unter der Annahme, dass das Modell selbst der Angreifer sein kann."
+  highlights:
+    - "Bedrohungsmodell aus den Befunden 2026 zu trojanisierten Open-Weight-Modellen (Cohere/Qwen 3.8, Model-as-a-Trojan)"
+    - "Compartments (Zwinger) mit Datenklassifikation, typisierten Einwegkanälen (Schleuse) und einem Broker, der ein Credential nie zum Modell lässt"
+    - "Egress-Gateway, MCP-/Werkzeug-Proxy und Modell-Proxy als einziger, von der Policy geprüfter Weg nach außen"
+  directions:
+    security:
+      blurb: "Sichere Laufzeitumgebung für KI-Agenten unter der Annahme, dass das Modell der Angreifer ist. Compartments mit Datenklassifikation, Default-Deny-Egress über ein einziges Gateway, ein Broker, damit Credentials nie in die Umgebung des Modells gelangen, Honeytokens, und eine Red-Team-Suite mit trojanisierten Modellen, die in der CI beim Abfließen scheitern muss."
+    ai:
+      blurb: "Infrastruktur, um Coding- und Forschungsagenten auf selbst betriebenen Modellen laufen zu lassen, ohne ihnen die Schlüssel zu geben — die betriebliche Seite lokaler KI."
+    open-source:
+      blurb: "Apache-lizenziertes Framework in früher Entwicklung; der Rahmen für die Arbeit an der Agenten-Sicherheit."
+
+- id: migace
+  title: "MIG-Ace — Schema-Migrationen, die sich beweisen lassen"
+  role: Autor
+  client: Open Source
+  summary: "Migrationsframework für PostgreSQL und Hibernate. Es migriert eine Datenbank, die bereits echte Daten enthält, und weist nach, dass das Ergebnis zum Schema passt, das die Anwendung erwartet. In Entwicklung. Apache-2.0."
+  directions:
+    open-source:
+      blurb: "PostgreSQL- und Hibernate-Migrationen, die nachweisen, dass die migrierte Datenbank zum erwarteten Schema passt. Kotlin und Gradle. In Entwicklung."
+    java:
+      blurb: "Migrationsframework für Java-Persistenz — PostgreSQL, Hibernate, ein Nachweis, dass das Ergebnis zum erwarteten Schema passt."
+
+- id: stunt
+  title: "Stunt — JUnit-5-Mocking durch Umschreiben der Klassen vor Ort"
+  role: Autor
+  client: Open Source
+  summary: "Ein Mocking-Framework für JUnit 5, das Klassen an Ort und Stelle umschreibt. Es mockt Statisches, private Methoden, finale Klassen, mit new erzeugte Objekte und JDK-Typen, sodass Produktionscode nicht erst testbar umgebaut werden muss. Java 17+. Apache-2.0, mit einem Leitfaden für die Migration von JMockit."
+  directions:
+    open-source:
+      blurb: "JUnit-5-Mocking durch Umschreiben der Klassen vor Ort — Statisches, private Methoden, finale Klassen, new und JDK-Typen. Java 17+, Apache-2.0."
+    java:
+      blurb: "Ein JUnit-5-Mocking-Framework für Code, der sich nicht auf Testbarkeit umbauen lässt, einschließlich eines Leitfadens für die Migration von JMockit."
+
+- id: langium-tools
+  title: "langium-tools — die Arbeit rund um eine Langium-Grammatik"
+  role: Autor
+  client: Open Source
+  summary: "Eine TypeScript-Bibliothek für DSLs mit Langium 4.4. Eine gemeinsame Liste von Lexer-, Parser- und Validierungsproblemen; Generatoren, die eine Datei nur umschreiben, wenn sich der Inhalt geändert hat; Snapshot-Tests für ganze Bäume erzeugter Dateien. MIT, veröffentlicht auf npm."
+  directions:
+    open-source:
+      blurb: "TypeScript-Werkzeuge für Langium 4.4 — eine Diagnoseliste, Generatoren, die nur geänderte Dateien schreiben, Snapshot-Tests für erzeugte Bäume. MIT, auf npm."
+    languages:
+      blurb: "Die Bibliothek rund um eine Langium-Grammatik — eine Diagnoseliste, inkrementelle Generatoren und Snapshot-Tests für die Dateien, die eine DSL ausgibt."
+
+- id: local-ai-stack
+  title: "Lokaler KI-Stack — Harnesses, Skills und LoRA-Feintuning auf eigener Hardware"
+  role: "Architekt, Entwickler"
+  summary: "Open-Weight-Modelle auf eigener GPU-Hardware; LoRA-Feintuning für Fachaufgaben; Coding-Agenten-Harnesses mit eigenen Skills und Werkzeugintegrationen."
+  directions:
+    ai:
+      blurb: "Selbst betriebene Inferenz (llama.cpp, vLLM) auf eigener GPU-Hardware, LoRA-Feintuning offener Modelle für Fachaufgaben, und die tägliche Arbeit mit Agent-Harnesses — Skills schreiben, Werkzeuge und MCP-Server anbinden, mehrere Agenten über Matrix orchestrieren."
+    security:
+      blurb: "Das Labor, in dem die Arbeit an der Agenten-Sicherheit geprüft wird — jeder Harness läuft hinter Ausgangskontrollen."
+
+- id: konsens
+  title: "KONSENS — Backend-Plattform für die deutsche Steuerverwaltung"
+  role: Chefarchitekt
+  client: "Steuerverwaltung, NRW"
+  scale: "seit Sommer 2012 · 25+ Ingenieure"
+  summary: "Technische Leitung einer Backend-Komponente von KONSENS, dem gemeinsamen Softwareprogramm der deutschen Bundes- und Landesfinanzverwaltungen — Datenhaltung, Geschäftsprozesse, Anbindung zahlreicher externer Systeme."
+  highlights:
+    - "Architektur- und Entwurfsverantwortung; technische Leitung für 25+ Ingenieure"
+    - "Textmodellgetriebene Entwicklung mit Xtext im Kern der Plattform"
+    - "Testgetrieben, mit Infrastructure as Code (Puppet)"
+  directions:
+    java:
+      blurb: "Chefarchitekt einer Backend-Komponente von KONSENS, dem gemeinsamen Softwareprogramm der deutschen Steuerverwaltungen, seit Sommer 2012. Architektur- und Entwurfsverantwortung, technische Leitung für 25+ Ingenieure; JBoss EAP, Hibernate, SOAP-Anbindungen an viele externe Systeme, Eclipse-RCP- und Vaadin-Clients, Maven/Gradle, TDD."
+    security:
+      blurb: "Chefarchitekt in Software für die Steuerverwaltung seit Sommer 2012 — eine Umgebung, in der Datenschutz, Nachvollziehbarkeit und die Anbindung Dutzender externer Systeme harte Anforderungen sind."
+    languages:
+      blurb: "Textmodellgetriebene Entwicklung mit Xtext im Herzen einer großen Plattform der öffentlichen Hand — DSLs als primäres Spezifikationsartefakt, mit erzeugter Persistenz, Diensten und UI, über ein Jahrzehnt gepflegt (Pay your taxes with Xtext, XtextCON 2014)."
+    rails:
+      blurb: "Puppet (Ruby-DSL) als Infrastructure as Code der Plattform."
+
+- id: parts-catalogue
+  title: Teilekatalog mit Suche und Berechtigungen
+  role: Wartung und Weiterentwicklung
+  client: Industrie
+  scale: "etwa 30–40 Stunden im Jahr"
+  summary: "Webbasierter Teilekatalog mit umfangreicher Suche und einem Berechtigungssystem, betrieben auf Windows Server mit Microsoft SQL Server. Fernwartung und Weiterentwicklung. Der aktuelle Aufwand liegt bei etwa 30–40 Stunden im Jahr, nach einem größeren Erstaufbau."
+  directions:
+    django:
+      blurb: "Ein Teilekatalog in Produktion — Suche, ein Berechtigungssystem, React und Node.js auf Windows Server — aus der Ferne gewartet. Der Stack ist JavaScript, nicht Django; die Arbeit steht hier als Webanwendung neben der Django-Seite."
+    security:
+      blurb: "Ein Berechtigungssystem auf einem Teilekatalog, die Anwendung auf Windows Server."
+
+- id: quartet-site
+  title: Webauftritt für ein Musikquartett
+  role: Entwickler
+  client: Musik
+  scale: wenige Stunden im Jahr
+  summary: "Entwicklung, Hosting, Backup und Wartung eines Django/PostgreSQL-Webauftritts. Läuft weiter, wenige Stunden im Jahr."
+  directions:
+    django:
+      blurb: "Django/PostgreSQL-Seite, durchgängig gebaut und betrieben — Entwicklung, Hosting, Backups, Updates."
+
+- id: redmine-plugins
+  title: "Redmine-Plugin-Suite — Entwicklung, Audit, Betrieb"
+  role: "Entwickler, Auditor"
+  client: Energie
+  scale: "etwa 20 Stunden im Monat"
+  summary: "Großes Redmine-Plugin für Datenaustausch und Datenpflege mit externen Systemen; Sicherheitsaudit von Open-Source-Plugins Dritter; Betrieb und Wartung der Redmine-Installation; Backup und Anonymisierung von Produktionsdaten. Aktiv seit April 2022, etwa 20 Stunden im Monat."
+  highlights:
+    - "Plugin für bidirektionalen Datenaustausch mit externen Systemen"
+    - "Audit von Open-Source-Plugins vor dem Einsatz"
+    - "Container-Betrieb (Podman), Backup- und Anonymisierungspipeline"
+  directions:
+    rails:
+      blurb: "Große Redmine-Plugin-Suite für einen Kunden aus dem Energiesektor — Datenaustausch und Datenpflege mit externen Systemen — plus der Betrieb der Installation selbst in Podman, Backups mit Restic, Lasttests mit JMeter und das Sicherheitsaudit jedes Drittanbieter-Plugins vor dem Produktivgang."
+    open-source:
+      blurb: "Pflege einer großen Menge von Redmine-Plugins und Audits von Open-Source-Plugins Dritter vor dem Produktivbetrieb."
+    security:
+      blurb: "Sicherheitsaudits von Redmine-Plugins Dritter; Anonymisierung von Produktionsdaten für Nicht-Produktivumgebungen."
+
+- id: catalog-android
+  title: Kamerabasierte Katalog-App für Kfz-Teile
+  role: Entwickler
+  client: Automobil
+  scale: "0,5 Monate · 1 Person"
+  summary: "Android-App für eine effiziente kamerabasierte Inventur von Kfz-Teilen, synchronisiert mit den internen IT-Systemen des Unternehmens."
+  directions:
+    java:
+      blurb: "Android-App (Java) für eine kamerabasierte Teileinventur mit Synchronisation zu internen Systemen."
+
+- id: ai-trading
+  title: KI-gestützter Handel mit Kryptowährungen
+  role: "Architekt, Entwickler"
+  client: Spieleindustrie
+  scale: "4 Monate · 2 Personen"
+  summary: "Entwurf und Training eigener Handelsmodelle auf Marktdaten; Datenpipeline, Trainingsinfrastruktur auf CUDA und Colab, Auswertung und Betrieb."
+  directions:
+    ai:
+      blurb: "Eigene Handelsmodelle, von Grund auf auf Marktdaten entworfen und trainiert — Feature-Pipelines in PostgreSQL, TensorFlow-Training auf CUDA und Colab, Walk-forward-Auswertung, und die Disziplin, Signal von Rauschen zu trennen."
+    django:
+      blurb: "Python-Datenpipeline und PostgreSQL-Feature-Store für die Handelsmodelle."
+
+- id: qt-cmake-port
+  title: Portierung einer Qt-Anwendung von Windows nach Linux
+  role: Entwickler
+  client: Spieleindustrie
+  scale: "0,5 Monate · 1 Person"
+  summary: "Eine C++/Qt-Anwendung mit einem neuen CMake-Build nach Linux portiert."
+  directions:
+    systems:
+      blurb: "C++/Qt-Anwendung von Windows nach Linux gebracht, mit einem sauberen CMake-Build."
+
+- id: catalog-app-prototype
+  title: Prototyp einer Katalog-App (Android/iOS)
+  role: "Designer, Entwickler"
+  client: Automobil
+  scale: "0,5 Monate · 1 Person"
+  summary: "Entwurf und Prototyp einer plattformübergreifenden Katalog-App — Frontend und Backend, OpenAPI-Vertrag, hohe Sicherheitsanforderungen."
+  directions:
+    security:
+      blurb: "Mobil-/Backend-Prototyp mit ausdrücklich hohen Sicherheitsanforderungen — API-Entwurf unter einem OpenAPI-Vertrag."
+
+- id: covid-mask
+  title: "COVID-Maskendetektor — Vision-Modell von der Datenerhebung bis zur Kundenanwendung"
+  role: "Designer, Entwickler (Ein-Personen-Projekt)"
+  client: Startup
+  scale: "3 Monate · 1 Person"
+  summary: "KI-System, das akustisch warnt, wenn jemand keine oder eine schlecht sitzende Maske trägt. Ein-Personen-Projekt — Datenerhebung, Modellentwurf und Training, Auslieferung, Betrieb, Gtk-Konfiguration und Web-Monitoring."
+  highlights:
+    - "Eigener Datensatz, erhoben und beschriftet; Modell von Grund auf entworfen und trainiert"
+    - "Echtzeit-Inferenz auf gewöhnlicher Hardware mit OpenCV"
+    - "Gtk-Konfigurationsanwendung und Web-Monitoring für den Kunden"
+  directions:
+    ai:
+      blurb: "Die ganze Schleife in einer Hand — Datensatz erheben und beschriften, den Detektor in TensorFlow entwerfen und trainieren, Echtzeit-Inferenz mit OpenCV, und eine Gtk-Konfigurationsanwendung plus Web-Monitoring an den Kunden ausliefern."
+    django:
+      blurb: "Python durchgängig — Trainingspipeline, OpenCV-Inferenzdienst und die Gtk-Desktopanwendung."
+
+- id: python-cpp-bridge
+  title: "Python-↔-C++-Brücke für einen CAD-Hersteller"
+  role: Entwickler
+  client: "CAD-Hersteller (Modedesign)"
+  scale: "0,5 Monate · 1 Person"
+  summary: "Brücke, um Daten aus Python über eine C++-Bibliothek zu laden und zu verarbeiten; mehrere Python-Versionen und 32-/64-Bit-Architekturen; automatisierte Tests."
+  directions:
+    systems:
+      blurb: "Binäre Brücke zwischen Python und einer C++-Bibliothek über mehrere Python-Versionen und 32-/64-Bit-Builds, mit einer automatisierten Testmatrix."
+    django:
+      blurb: "Native-Extension-Arbeit — eine C++-Bibliothek für Python über Versionen und Architekturen hinweg verfügbar machen."
+
+- id: xtext-forms
+  title: Webformulare aus Xtext-Modellen
+  role: "Xtext-Architekt, Entwickler"
+  client: Energie
+  scale: "6 Monate · 3 Personen"
+  summary: "Interaktives zehnseitiges Webformular mit umfangreichen Geschäftsregeln, aus einer Xtext-DSL erzeugt — Backend und Web-Frontend."
+  directions:
+    languages:
+      blurb: "Zehnseitiges interaktives Formular mit komplexen Geschäftsregeln in einer Xtext-DSL, erzeugt als Backend und JSF-Frontend."
+    java:
+      blurb: "Java-EE-/JSF-Anwendung auf JBoss 5 mit Hibernate, erzeugt aus Xtext-Modellen."
+
+- id: test-lab
+  title: Software-Testlabor
+  role: "Analyst, Entwickler"
+  client: Energie
+  scale: "3 Monate · 2 Personen"
+  summary: "Webbasierte Java-Enterprise-Lösung zur Steuerung komplexer Testabläufe von Softwareprodukten in einem großen Unternehmen; Anforderungsanalyse aus Kundengesprächen, Backend und Frontend."
+  directions:
+    java:
+      blurb: "Java-EE-/JSF-Anwendung zur Steuerung von Testabläufen, von den Anforderungsgesprächen bis zur Auslieferung."
+
+- id: workflow-system
+  title: Nachrichtenbasierendes Workflow-System
+  role: "Webdesigner, Entwickler"
+  client: Gesetzliche Unfallversicherung
+  scale: "9 Monate · 4 Personen"
+  summary: "Nachrichtenbasierendes Workflow-System mit mehreren sendenden und empfangenden Parteien; Web-Administrationsoberfläche; Ant-Build und ein Python-Werkzeug für die Konfiguration."
+  directions:
+    java:
+      blurb: "JMS-basiertes Workflow-System auf WebLogic mit Oracle-ADF-Administrationsoberfläche; dazu das Ant-Build-Werkzeug und ein Python-Konfigurationswerkzeug."
+
+- id: redmine-fdd
+  title: "Redmine, Git und Gerrit für Feature-driven Development"
+  role: "Ideengeber, Designer, Entwickler"
+  scale: "1 Monat · 1 Person"
+  summary: "Redmine-Plugin, das Feature-Branches je Ticket anlegt, sie überwacht und aus den Commits eines gewählten Branches Gerrit-Review-Anfragen erzeugt; Demo-VM mit allen Diensten vorkonfiguriert."
+  directions:
+    rails:
+      blurb: "Redmine-Plugin, das den Feature-driven-Ablauf automatisiert — ein Branch je Ticket, Überwachung der Branches, Gerrit-Review-Anfragen aus Commits — plus eine vorkonfigurierte Demo-VM."
+    open-source:
+      blurb: "Redmine/Git/Gerrit-Workflow-Plugin."
+
+- id: rule-dsl
+  title: Regel-DSL für die Aufgabenverteilung
+  role: "Designer, Entwickler"
+  scale: "3 Wochen · 1 Person"
+  summary: "Kundenspezifische Regelsprache, die Aufgaben nach fachlichen Attributen verteilt — reguläre Ausdrücke, benutzerdefinierte Funktionen, und von der DSL getriebene Tests mit sehr guter Abdeckung."
+  directions:
+    languages:
+      blurb: "Regelsprache für die Aufgabenverteilung mit Unterstützung für reguläre Ausdrücke und benutzerdefinierte Funktionen, übersetzt über den Eclipse-JDT-Compiler; die DSL war zugleich die Testspezifikation."
+
+- id: javaee-batch
+  title: Java-EE-Framework für asynchrone verteilte Verarbeitung
+  role: "Architekt, Designer, Entwickler"
+  scale: "2 Monate · 1 Person"
+  summary: "Plattform für arbeitspaketorientierte Hintergrundprozesse mit mehreren Arten von Abhängigkeiten, unabhängig von Application Server und Datenbank, clusterfähig, mit garantierter Datenintegrität bei instabiler Infrastruktur und umfangreicher JUnit-Abdeckung."
+  directions:
+    java:
+      blurb: "Arbeitspaket-Batch-Framework auf JMS — Abhängigkeitstypen, Clusterfähigkeit, portabel zwischen JBoss und WebLogic, und garantierte Datenintegrität, wenn Application Server oder Broker ausfällt."
+
+- id: meter-data
+  title: Zählerdatenerfassung
+  role: "Architekt, Java-SE-/Java-EE-Coach"
+  client: Energie
+  scale: "5 Monate · 3 Personen"
+  summary: "Java-EE-Anwendung, die eine große Zahl von Stromzählern fortlaufend abfragt, ausgefallene Zähler erkennt und die Daten über einen Webservice bereitstellt — portabel über Betriebssysteme und Datenbanken. Architektur, Code-Review, Optimierung und Coaching."
+  directions:
+    java:
+      blurb: "Fortlaufende Abfrage einer großen Zählerflotte mit Ausfallerkennung und Webservice-Schnittstelle; Architektur, Code-Reviews und Java-EE-Coaching für das Team."
+
+- id: accident-insurance-2
+  title: "Software für die gesetzliche Unfallversicherung — Weiterentwicklung"
+  role: "Designer, Entwickler, Coach"
+  client: Gesetzliche Unfallversicherung
+  scale: "1,5 Jahre · 5 Personen"
+  summary: "Neue Anwendungsfälle, Konfiguration und Optimierung für große Datenmengen, Schulung der Entwickler des Kunden, und ein verbesserter Entwicklungsablauf mit Eclipse, Git, Gerrit und Redmine, verbunden durch ein eigenes Plugin."
+  directions:
+    java:
+      blurb: "Weiterentwicklung und Optimierung großer Datenmengen in einem Java-EE-Fallmanagement; Schulung der Entwickler des Kunden."
+    rails:
+      blurb: "Redmine-Plugin auf Rails, das Git und Gerrit in den Ablauf des Teams einbindet."
+
+- id: mdsd-framework
+  title: Softwareindustrialisierung mit modellgetriebener Entwicklung
+  role: "Initiator, DSL-Designer, Entwickler"
+  client: Intern
+  scale: "4 Monate · 2 Personen"
+  summary: "Generisches Rapid-Application-Development-Framework nach MDA-Prinzipien — DSLs für Datenmodell und GUI-Masken, Erzeugung von Persistenz, Server-Konvertern und Client-Masken mit fachlichen Constraints; Maven-Build und Prototyp."
+  directions:
+    languages:
+      blurb: "Zwei geschichtete DSLs in Xtext 1.0 — eine Server-DSL für das Datenmodell und eine daraus abgeleitete GUI-DSL — erzeugen Persistenz, DTO-Konverter und Client-Masken mit fachlichen Constraints. Ein vollständiger modellgetriebener RAD-Stack, als Initiator entworfen und gebaut."
+    java:
+      blurb: "Java-EE-6-Architektur, auf Codegenerierung ausgelegt; Eclipse-RCP-Client."
+
+- id: accident-insurance-1
+  title: "Software für die gesetzliche Unfallversicherung — Neuentwicklung"
+  role: "Teamleitung, Designer, Entwickler"
+  client: Gesetzliche Unfallversicherung
+  scale: "2,5 Jahre · 40 Personen"
+  summary: "Integriertes Fallmanagement für die gesetzliche Unfallversicherung — mehrschichtige JBoss-Architektur, Eclipse-RCP-Client, Analyse des Altsystems (Centura, PL/SQL) und Migration. Teamleitung, Persistenzschicht, Basiskomponenten, Dokumentenerzeugung, UML-basierte Codegenerierung, Anbindung von Signatur- und ECM-Systemen."
+  directions:
+    java:
+      blurb: "Projekt mit 40 Personen für ein mehrschichtiges Java-EE-Fallmanagement mit Eclipse-RCP-Client — Teamleitung für Persistenz (Hibernate), Basiskomponenten, RTF/SQL-Dokumentenerzeugung, UML-Codegenerierung und die Anbindung von Signatur- und ECM-Systemen."
+    languages:
+      blurb: "Codegenerierung aus UML-Modellen (Enterprise Architect) und Parsing mit ANTLR in einem großen Java-EE-Projekt."
+
+- id: 7zip-jbinding
+  title: "7-Zip-JBinding — Java-Bindung an die 7-Zip-Kompressionsalgorithmen"
+  role: "Gründer, Designer, Entwickler"
+  client: Open Source
+  scale: "6 Monate · 1 Person"
+  summary: "Plattformunabhängige Java-API auf die 7-Zip-Algorithmen — JNI-konforme C++-Bibliothek, archivformatunabhängige Schnittstelle, passwortgeschützte und mehrteilige Archive, Windows/Linux/macOS in 32 und 64 Bit plus ARM, umfangreiche Tests auf jeder Plattform. Weltweit im Einsatz seit 2007."
+  directions:
+    open-source:
+      blurb: "2007 gegründet und seither gepflegt — eine JNI-Bindung, die Java den vollen Satz der 7-Zip-Algorithmen hinter einer archivformatunabhängigen API gibt. Passwortgeschützte und mehrteilige Archive, Windows/Linux/macOS in 32 und 64 Bit plus ARM, eine Testsuite auf jedem Ziel. Etwa 450.000 Downloads auf Maven Central in einem jüngeren Dreimonatsfenster (Ende 2026). SourceForge ist deutlich kleiner, etwa 100 bis 250 im Monat."
+    systems:
+      blurb: "JNI-konforme C++-Bibliothek um 7-Zip mit umfangreicher C++-Metaprogrammierung, für sechs Plattform-/Architekturkombinationen mit CMake gebaut und auf jeder mit CTest und JUnit getestet."
+    java:
+      blurb: "Weit verbreitete Java-Bibliothek — der Entwurf der archivformatunabhängigen API und die JNI-Schicht darunter."
+
+- id: copy-protection
+  title: Hardwaregebundene Lizenzen
+  role: "Teamleitung, Designer, Entwickler"
+  client: Bank- und Immobilien-Software
+  scale: "2 Monate · 2 Personen"
+  summary: "Lizenzen, die an die Hardware gebunden sind — kryptographischer Entwurf des Verschlüsselungsverfahrens, des Lizenznummernformats und des Generators, zeitlich begrenzte und unbefristete Lizenzen; Lizenzgenerator und Schutzkomponente."
+  directions:
+    security:
+      blurb: "Die Kryptographie eines kommerziellen Systems hardwaregebundener Lizenzen entworfen — Lizenzformat und Generator, Hardwarebindung über WMI, zeitlich begrenzte und unbefristete Lizenzen — und die Umsetzung geleitet. Die Analyse der Angriffsfläche war Teil des Entwurfs."
+    systems:
+      blurb: "Native Windows-Komponente in C/C++ mit Crypto++ und Hardware-Fingerabdruck über WMI."
+
+- id: idscript
+  title: "IDScript — eine allgemeine Skriptsprache"
+  role: "Designer, Entwickler"
+  client: Bank- und Immobilien-Software
+  scale: "4 Jahre · 2 Personen"
+  summary: "Neue Version einer firmeneigenen Sprache für kundenspezifische Prozesse — Regelwerke, Workflows, Dokumentenerzeugung und Auswertung von PDF-Formularen. Neue Syntax und Sprachkonstrukte, Hochleistungsparser, Bytecode und Laufzeit, Standardbibliothek, C-↔-Skript-Brücke, generische OLE-Anbindung (Word, Excel), Plugin-Schnittstelle, Bytecode-Verschlüsselung, Konverter von der alten Syntax, IDE auf Eclipse RCP, LaTeX-Dokumentation."
+  highlights:
+    - "Parser, Bytecode-Compiler und virtuelle Maschine von Grund auf"
+    - "Bidirektionale C-↔-Skript-Brücke und generische OLE-Automation"
+    - "Eclipse-RCP-IDE und vollständige Sprachdokumentation"
+  directions:
+    languages:
+      blurb: "Eine vollständige Sprache, über vier Jahre gebaut — Syntax, Hochleistungsparser, Bytecode-Compiler, virtuelle Maschine, Standardbibliothek, eine bidirektionale C-↔-Skript-Brücke, generische OLE-Automation von Word und Excel, eine Plugin-Schnittstelle, ein Konverter von der alten Syntax, eine Eclipse-RCP-IDE und das LaTeX-Handbuch. Im Einsatz für Regelwerke, Workflows und Dokumentenerzeugung."
+    systems:
+      blurb: "Interpreter und Bytecode-VM in C/C++ mit einer OLE-Automationsschicht und einem Plugin-ABI."
+    security:
+      blurb: "Bytecode-Verschlüsselung, um die mit dem Produkt ausgelieferte kundenspezifische Geschäftslogik zu schützen."
+
+- id: crypto-layer
+  title: Kryptographische Schicht für transparenten Zugriff auf verschlüsselte Dateien
+  role: "Designer, Entwickler"
+  client: Bank- und Immobilien-Software
+  scale: "8 Monate · 1 Person"
+  summary: "Sicherheitskomponente für transparente Ver- und Entschlüsselung von Dateien aus C/C++ — Analyse und Anbindung vorhandener kryptographischer Routinen; flexible Architektur für mehrere Verfahren mit automatischer Erkennung hinter einer stdio-ähnlichen Schnittstelle; Konsolenwerkzeug für manuelle Ver- und Entschlüsselung."
+  directions:
+    security:
+      blurb: "Erstes berufliches Projekt, 2001 — eine transparente Verschlüsselungsschicht für Anwendungsdaten. Mehrere Verfahren mit automatischer Erkennung, eine stdio-ähnliche Schnittstelle, sodass Anwendungscode kein Schlüsselmaterial anfasst, und die Prüfung der kryptographischen Routinen, die sie ersetzt hat."
+    systems:
+      blurb: "C/C++-I/O-Schicht mit einer stdio-ähnlichen Schnittstelle um Crypto++-Verfahren."
+
+- id: rtos
+  title: Eigenes Betriebssystem (Hobby)
+  role: Co-Autor
+  summary: "Ein Hobbyprojekt, zu gleichen Teilen mit einem Freund. Der größte Teil der Zeit ging in das Selbststudium des Betriebssystem-Entwurfs. Ein eigenes System in Assembler und Watcom C für den i386-Protected-Mode — Speicherverwaltung, Boot, Scheduler, Multitasking, ein Maustreiber, ein FAT-Treiber und Systembibliotheken."
+  directions:
+    systems:
+      blurb: "Hobbyprojekt mit neunzehn, zu gleichen Teilen mit einem Freund. Der größte Teil der Zeit ging in das Selbststudium des Betriebssystem-Entwurfs. Assembler und Watcom C, i386-Protected-Mode — Multitasking, ein Maustreiber, ein FAT-Treiber und Systembibliotheken."
+    embedded:
+      blurb: "Bare-Metal-Hobbysystem auf dem i386 — Protected Mode, Multitasking, Maus- und FAT-Treiber — dieselbe Disziplin, später auf Mikrocontrollern."
+    security:
+      blurb: "Speicherverwaltung und Privilegien im Protected Mode, gelernt, indem sie in einem Hobby-Betriebssystem geschrieben wurden."
+
+- id: virus-lab
+  title: DOS-Virenlabor und ein passender Antivirus
+  role: Autor
+  client: Ausbildung und Beruf
+  summary: "Halb Ausbildung, halb beruflich. DOS-Viren in Assembler in einem isolierten Labor, und ein Antivirus, der sie erkannt und entfernt hat."
+  directions:
+    security:
+      blurb: "Hier beginnt der Sicherheitsfaden. Halb Ausbildung, halb beruflich — DOS-Viren in einem isolierten Labor, und der Antivirus, der sie erkannt und entfernt hat."
+    systems:
+      blurb: "x86-Assembler unter DOS, für das Virenlabor und für den Antivirus, der danach aufgeräumt hat."
+
+- id: pic-projects
+  title: "PIC-Mikrocontroller — Assembler, C++, Bluetooth LE"
+  role: "Designer, Entwickler"
+  summary: "Mikrocontroller-Arbeit seit etwa 2015 — PIC in Assembler, XC8-C++ und Arduino; ein IoT-Gerät mit einem Toshiba-PAN1762-Bluetooth-5.0-Modul; ein eigener Simulator für Firmware-Tests."
+  directions:
+    embedded:
+      blurb: "PIC-Assembler, XC8-C++ und Arduino seit etwa 2015. Ein IoT-Gerät um das Toshiba-PAN1762-Bluetooth-5.0-Modul, und ein eigener Simulator, damit Firmware geprüft werden kann, bevor die Hardware da ist."
+    systems:
+      blurb: "Firmware in Assembler und C++ auf Hardware mit Kilobytes, nicht Gigabytes."

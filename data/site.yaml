@@ -79,14 +79,14 @@ directions:
   - slug: systems
     nav: Systems
     title: Systems & C/C++
-    short: An operating system kernel at 19, JNI bindings, cross-platform C++ builds, Python–C++ bridges.
+    short: A hobby operating system at 19, JNI bindings, cross-platform C++ builds, Python–C++ bridges.
     since: 1999
     accent: "#3f4a5c"
     related: [embedded, languages, security]
   - slug: open-source
     nav: Open Source
     title: Open source
-    short: 7-Zip-JBinding since 2007, Redmine plugins, xtextcasts.org, Torhaus — all under openbrod.org.
+    short: 7-Zip-JBinding, Stunt, langium-tools, MIG-Ace, Redmine plugins and Torhaus — all under openbrod.org.
     since: 2007
     accent: "#1a7a6b"
     related: [languages, rails, security]
