@@ -1,0 +1,13 @@
+name: Reject private component ids
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  private-ids:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Fail if a private component id appears in the tree
+        run: python3 scripts/check-private-ids.py
