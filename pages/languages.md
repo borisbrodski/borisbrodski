@@ -14,7 +14,7 @@ Between 2002 and 2007 I designed and implemented a new version of a company's sc
 
 ## Xtext and model-driven development
 
-Xtext came in 2006 with version 1.0, first in a model-driven RAD framework that generated persistence, server and client layers from two layered DSLs, then in a ten-page web form generated from a DSL. Since 2012 it is at the heart of the KONSENS backend component I architect: text models as the primary artefact, maintained and evolved for over a decade by a team of 15+. That story was the XtextCON 2014 talk "Pay your taxes with Xtext". Newer work uses Langium.
+Xtext came in 2006 with version 1.0, first in a model-driven RAD framework that generated persistence, server and client layers from two layered DSLs, then in a ten-page web form generated from a DSL. Since 2012 it is at the heart of the KONSENS backend component I architect: text models as the primary artefact, maintained and evolved for over a decade by a team of 25+. That story was the XtextCON 2014 talk "Pay your taxes with Xtext". Newer work uses Langium.
 
 ## Teaching it
 

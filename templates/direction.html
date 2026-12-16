@@ -14,7 +14,7 @@
   </ul>
   {% endif %}
   <p class="actions">
-    {% if cv_pdf %}<a class="btn" href="/{{ cv_pdf }}">One-page CV for {{ direction.nav }} (PDF)</a>{% endif %}
+    {% if skills_pdf %}<a class="btn" href="/{{ skills_pdf }}">Skills PDF</a>{% endif %}
     <a class="btn ghost" href="mailto:{{ site.email }}?subject={{ direction.nav | urlencode }}">Get in touch</a>
   </p>
 </section>

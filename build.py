@@ -159,11 +159,9 @@ def main() -> int:
     shutil.copytree(STATIC, OUT)
     (OUT / "CNAME").write_text(site["domain"] + "\n")
 
-    cv_dir = STATIC / "cv"
-    cv_de = next((f.name for f in sorted(cv_dir.glob("*-de.pdf"))), None) if cv_dir.exists() else None
     skills_pdf = "cv/boris-brodski-skills.pdf"
 
-    base = dict(site=site, year=YEAR_NOW, cv_de=cv_de,
+    base = dict(site=site, year=YEAR_NOW,
                 skills_pdf=skills_pdf if (STATIC / skills_pdf).exists() else None)
     pages_built = 0
 
@@ -177,26 +175,23 @@ def main() -> int:
     for d in site["directions"]:
         slug = d["slug"]
         page = load_page(slug)
-        cv_pdf = f"cv/boris-brodski-{slug}.pdf"
         groups = skills_for(skills, slug)
         render("direction.html", OUT / slug / "index.html", direction=d, page=page,
                projects=projects_for(projects, slug), skills=groups,
                timeline=timeline_svg(groups, limit=18), talks=talks_for(talks, slug),
-               cv_pdf=cv_pdf if (STATIC / cv_pdf).exists() else None,
                related=[o for o in site["directions"] if o["slug"] in (d.get("related") or [])])
 
     # hub
     featured = [p for p in projects if p.get("featured")]
     featured.sort(key=lambda p: p.get("featured_rank", 9))
-    render("index.html", OUT / "index.html", page=load_page("index"), featured=featured)
+    render("index.html", OUT / "index.html", page=load_page("index"), featured=featured,
+           education=education)
 
     # full CV
     chrono = sorted(projects, key=lambda p: (-p.get("start", 0), -(p.get("end") or 9999)))
-    cv_pdfs = [(d, f"cv/boris-brodski-{d['slug']}.pdf") for d in site["directions"]
-               if (STATIC / f"cv/boris-brodski-{d['slug']}.pdf").exists()]
     render("cv.html", OUT / "cv" / "index.html", page=load_page("cv"), projects=chrono,
            skills=skills_for(skills, None), timeline=timeline_svg(skills_for(skills, None), 40),
-           talks=talks_for(talks, None), education=education, cv_pdfs=cv_pdfs)
+           talks=talks_for(talks, None), education=education)
 
     render("404.html", OUT / "404.html")
 

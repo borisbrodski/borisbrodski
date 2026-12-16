@@ -30,6 +30,7 @@
       <a href="/{{ d.slug }}/"{% if direction and direction.slug == d.slug %} aria-current="page"{% endif %}>{{ d.nav }}</a>
       {% endfor %}
       <a href="/cv/"{% if is_cv %} aria-current="page"{% endif %}>CV</a>
+      {% if skills_pdf %}<a class="nav-pdf" href="/{{ skills_pdf }}">Skills PDF</a>{% endif %}
     </nav>
     <button class="theme" type="button" aria-label="Toggle colour theme" title="Toggle theme">◐</button>
   </div>

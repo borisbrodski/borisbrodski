@@ -15,7 +15,8 @@
     - Threat model built from the 2026 trojaned-open-weights findings (Cohere/Qwen 3.8, "Model-as-a-Trojan")
     - Compartments (Zwinger) with data classification, typed one-way channels (Schleuse), a broker that never lets a credential reach the model
     - Egress gateway, MCP/tool proxy and model proxy as the single, policy-checked path out
-  # TODO: add the repository link once the Torhaus repo is public.
+  link: https://torhaus.openbrod.org
+  link_text: torhaus.openbrod.org
   featured: true
   featured_rank: 2
   directions:
@@ -68,11 +69,11 @@
   start: 2012
   role: Chief software architect
   client: Tax administration, NRW
-  scale: 11+ years · 15+ engineers
+  scale: since summer 2012 · 25+ engineers
   tech: [Java EE, JBoss EAP, Xtext, Hibernate, SOAP, Oracle DB, Eclipse RCP, Vaadin, Maven, Gradle, Puppet, TDD]
   summary: Technical lead for a backend component of KONSENS, the joint software programme of the German federal and state tax administrations — data management, business processes, integration with numerous external systems.
   highlights:
-    - Architecture and design authority; coaching a team of 15+ engineers
+    - Architecture and design authority; technical lead for 25+ engineers
     - Text-model-driven development with Xtext at the core of the platform
     - Test-driven, with infrastructure as code (Puppet)
   featured: true
@@ -80,16 +81,33 @@
   directions:
     java:
       rank: 1
-      blurb: Chief architect for a backend component of KONSENS, the joint software programme of Germany's tax administrations. Architecture and design authority for 11+ years, coaching 15+ engineers; JBoss EAP, Hibernate, SOAP integrations with many external systems, Eclipse RCP and Vaadin clients, Maven/Gradle, TDD.
+      blurb: Chief architect for a backend component of KONSENS, the joint software programme of Germany's tax administrations, since summer 2012. Architecture and design authority, technical lead for 25+ engineers; JBoss EAP, Hibernate, SOAP integrations with many external systems, Eclipse RCP and Vaadin clients, Maven/Gradle, TDD.
     security:
       rank: 2
-      blurb: Eleven years as chief architect in tax administration software — an environment where data protection, auditability and integration with dozens of external systems are hard requirements, not features.
+      blurb: Chief architect in tax administration software since summer 2012 — an environment where data protection, auditability and integration with dozens of external systems are hard requirements, not features.
     languages:
       rank: 2
       blurb: Xtext text-model-driven development at the heart of a large public-sector platform — DSLs as the primary specification artefact, with generated persistence, services and UI, maintained over a decade ("Pay your taxes with Xtext", XtextCON 2014).
     rails:
       rank: 3
       blurb: Puppet (Ruby DSL) for the platform's infrastructure as code.
+
+- id: parts-catalogue
+  title: Parts catalogue with search and permissions
+  period: 06/2023 –
+  start: 2023
+  role: Maintenance and further development
+  client: Industry
+  scale: about 30–40 hours a year
+  tech: [JavaScript, TypeScript, React, Node.js, Microsoft SQL Server, GitLab Actions, Apache, Redis, SAP export]
+  summary: Web-based parts catalogue with comprehensive search and a permission system, hosted on Windows Server with Microsoft SQL Server. Remote maintenance and further development. Current effort is about 30–40 hours a year, after a larger initial build.
+  directions:
+    django:
+      rank: 2
+      blurb: A production web catalogue — search, a permission system, React and Node.js on Windows Server — maintained remotely. The stack is JavaScript, not Django; it sits on this page as web-application work beside the Django site.
+    security:
+      rank: 3
+      blurb: A permission system on a parts catalogue, with the application hosted on Windows Server.
 
 - id: quartet-site
   title: Web presence for a music quartet
@@ -98,7 +116,8 @@
   role: Developer
   client: Music
   tech: [Python, Django, PostgreSQL]
-  summary: Development, hosting, backup and maintenance of a Django/PostgreSQL web presence.
+  summary: Development, hosting, backup and maintenance of a Django/PostgreSQL web presence. Still ongoing, a few hours a year.
+  scale: a few hours a year
   directions:
     django:
       rank: 1
@@ -111,7 +130,8 @@
   role: Developer, auditor
   client: Energy
   tech: [Ruby, Ruby on Rails, Redmine, PostgreSQL, Docker, Podman, Restic, JMeter]
-  summary: Large Redmine plugin for data exchange and data maintenance with external systems; security audit of third-party open-source plugins; operation and maintenance of the Redmine installation; backup and anonymisation of production data.
+  summary: Large Redmine plugin for data exchange and data maintenance with external systems; security audit of third-party open-source plugins; operation and maintenance of the Redmine installation; backup and anonymisation of production data. Active since April 2022, about 20 hours a month.
+  scale: about 20 hours a month
   highlights:
     - Plugin for bidirectional data exchange with external systems
     - Audit of open-source plugins before deployment
@@ -134,6 +154,7 @@
   end: 2022
   role: Developer
   client: Automotive
+  scale: 0.5 months · 1 person
   tech: [Android SDK, Java, PHP, MySQL]
   summary: Android app for efficient camera-based inventory of car parts, synchronised with the company's internal IT systems.
   directions:
@@ -148,7 +169,7 @@
   end: 2022
   role: Architect, developer
   client: Gaming industry
-  scale: 2 people
+  scale: 4 months · 2 people
   tech: [Python, TensorFlow, CUDA, Google Colab, PostgreSQL]
   summary: Design and training of custom trading models on market data; data pipeline, training infrastructure on CUDA and Colab, evaluation and operation.
   directions:
@@ -166,6 +187,7 @@
   end: 2021
   role: Developer
   client: Gaming industry
+  scale: 0.5 months · 1 person
   tech: [C++, Qt, CMake, GCC, Make]
   summary: Ported a C++/Qt application to Linux with a new CMake-based build.
   directions:
@@ -180,6 +202,7 @@
   end: 2021
   role: Designer, developer
   client: Automotive
+  scale: 0.5 months · 1 person
   tech: [React Native, Symfony, PHP, OpenAPI]
   summary: Design and prototype of a cross-platform catalogue app — frontend and backend, OpenAPI contract, high security requirements.
   directions:
@@ -194,6 +217,7 @@
   end: 2021
   role: Designer, developer (one-person project)
   client: Startup
+  scale: 3 months · 1 person
   tech: [Python, TensorFlow, OpenCV, Gtk, React, Node.js]
   summary: AI system that acoustically warns people wearing no mask or a badly fitted one. One-person project — data collection, model design and training, deployment, operation, Gtk configuration UI and web monitoring.
   highlights:
@@ -217,6 +241,7 @@
   end: 2020
   role: Developer
   client: Fashion-design CAD manufacturer
+  scale: 0.5 months · 1 person
   tech: [Python, C++, CPython API]
   summary: Bridge for loading and processing data from Python through a C++ library; supports several Python versions and 32/64-bit architectures; automated tests.
   directions:
@@ -234,7 +259,7 @@
   end: 2012
   role: Xtext architect, developer
   client: Energy
-  scale: 3 people
+  scale: 6 months · 3 people
   tech: [Java, Xtext 2.1, Xtend, Java EE, JSF, JBoss 5, Hibernate, Oracle DB, IntelliJ]
   summary: Interactive ten-page web form with extensive business rules, generated from an Xtext DSL — backend and web frontend.
   directions:
@@ -252,7 +277,7 @@
   end: 2011
   role: Analyst, developer
   client: Energy
-  scale: 2 people
+  scale: 3 months · 2 people
   tech: [Java EE, JSF, JBoss 5, Hibernate, Oracle DB]
   summary: Web-based Java enterprise solution for managing complex test workflows of software products inside a large corporation; requirements analysis from customer interviews, backend and frontend.
   directions:
@@ -267,7 +292,7 @@
   end: 2011
   role: Web designer, developer
   client: Statutory accident insurance
-  scale: 4 people
+  scale: 9 months · 4 people
   tech: [Java, Oracle ADF, JMS, Struts, WebLogic, Ant, Python]
   summary: Message-based workflow system with multiple sending and receiving parties; web administration UI; Ant-based build tooling and a Python configuration tool.
   directions:
@@ -281,6 +306,7 @@
   start: 2010
   end: 2010
   role: Project idea, designer, developer
+  scale: 1 month · 1 person
   tech: [Ruby, Ruby on Rails, Redmine, Git, Gerrit]
   summary: Redmine plugin that automates feature branches per issue, monitors them and creates Gerrit review requests from the commits of a selected branch; demo VM with all services preconfigured.
   directions:
@@ -297,6 +323,7 @@
   start: 2010
   end: 2010
   role: Designer, developer
+  scale: 3 weeks · 1 person
   tech: [Java, JavaCC, Eclipse JDT compiler, Drools, RocketJ]
   summary: Customer-specific rule language for distributing tasks by business attributes — regular expressions, user-defined functions, and DSL-driven tests giving excellent coverage.
   directions:
@@ -310,6 +337,7 @@
   start: 2010
   end: 2010
   role: Architect, designer, developer
+  scale: 2 months · 1 person
   tech: [Java EE, JMS, JBoss 5/6, WebLogic 10, JUnit]
   summary: Platform for work-package-oriented background processes with several kinds of dependencies, independent of application server and database, cluster-capable, with guaranteed data integrity under unstable infrastructure and comprehensive JUnit coverage.
   directions:
@@ -322,9 +350,9 @@
   period: 02/2010 – 11/2010
   start: 2010
   end: 2010
-  role: Architect, Java EE coach
+  role: Architect, Java SE / Java EE coach
   client: Energy
-  scale: 3 people
+  scale: 5 months · 3 people
   tech: [Java EE, JBoss 5, Web services, JMS, Oracle DB 11g, MySQL]
   summary: Java EE application polling a large number of electricity meters continuously, detecting failed meters and exposing data through a web service — portable across operating systems and databases. Architecture, code review, optimisation and coaching.
   directions:
@@ -339,7 +367,7 @@
   end: 2010
   role: Designer, developer, coach
   client: Statutory accident insurance
-  scale: 5 people
+  scale: 1.5 years · 5 people
   tech: [Java EE, JMS, JBoss 5, Ruby on Rails, Git, Gerrit, Redmine]
   summary: New use cases, configuration and optimisation for large data volumes, training for the customer's developers, and an optimised development workflow with Eclipse, Git, Gerrit and Redmine integrated by an own plugin.
   directions:
@@ -357,7 +385,7 @@
   end: 2010
   role: Project initiator, DSL designer, developer
   client: Internal
-  scale: 2 people
+  scale: 4 months · 2 people
   tech: [Java, Xtext 1.0, Java EE 6, JBoss 6, Eclipse RCP, PostgreSQL, Oracle DB]
   summary: Generic rapid-application-development framework on MDA principles — DSLs describing data model and GUI masks, generating persistence, server converters and client mask definitions with business constraints; Maven build and prototype.
   directions:
@@ -392,6 +420,7 @@
   start: 2007
   role: Founder, designer, developer
   client: Open source
+  scale: 6 months · 1 person
   tech: [C++, JNI, Java, C++ metaprogramming, CMake, CTest, JUnit, GCC]
   summary: Platform-independent Java API to the 7-Zip algorithms — JNI-conformant C++ library, archive-format-independent interface, password-protected and multi-part archives, Windows/Linux/macOS in 32 and 64 bit plus ARM, extensive tests on every platform. In production use worldwide since 2007.
   link: https://sevenzipjbind.sourceforge.net/
@@ -401,7 +430,7 @@
   directions:
     open-source:
       rank: 1
-      blurb: Founded in 2007 and maintained since — a JNI binding that gives Java the full 7-Zip algorithm set behind an archive-format-independent API. Password-protected and multi-part archives, Windows/Linux/macOS on 32 and 64 bit plus ARM, a test suite that runs on every target. Around ten thousand downloads a month on Maven Central.
+      blurb: Founded in 2007 and maintained since — a JNI binding that gives Java the full 7-Zip algorithm set behind an archive-format-independent API. Password-protected and multi-part archives, Windows/Linux/macOS on 32 and 64 bit plus ARM, a test suite that runs on every target. About 450,000 downloads on Maven Central in a recent three-month window (late 2026). SourceForge is far smaller, about 100 to 250 a month.
     systems:
       rank: 1
       blurb: JNI-conformant C++ library around 7-Zip with heavy C++ metaprogramming, cross-compiled for six platform/architecture combinations with CMake and tested with CTest and JUnit on each.
@@ -416,7 +445,7 @@
   end: 2007
   role: Team lead, designer, developer
   client: Banking, real estate software
-  scale: 2 people
+  scale: 2 months · 2 people
   tech: [C, C++, Crypto++, Windows WMI API, OLE, Visual Studio]
   summary: Copy-protection system with licences bound to hardware — cryptographic design of the encryption scheme, licence number format and generator, time-limited and perpetual licences; licence generator and protection component.
   directions:
@@ -461,6 +490,7 @@
   end: 2002
   role: Designer, developer
   client: Banking, real estate software
+  scale: 8 months · 1 person
   tech: [C, C++, Crypto++, Visual Studio]
   summary: Security component for transparent en-/decryption of files from C/C++ — analysis and integration of existing cryptographic routines; flexible architecture supporting several ciphers with automatic detection behind a stdio-like interface; console tool for manual en-/decryption.
   directions:
@@ -491,47 +521,33 @@
       blurb: Protected-mode memory management and privilege levels, learned by implementing them.
 
 - id: virus-lab
-  title: DOS virus techniques and a matching antivirus (study project)
+  title: DOS virus lab and a matching antivirus
   period: 1998 – 1999
   start: 1998
   end: 1999
   role: Author
+  client: Education and professional
   tech: [x86 assembler, DOS]
-  summary: Studied infection, stealth and self-modification techniques of DOS viruses by writing proof-of-concept specimens in an isolated lab, then wrote an antivirus that detected and removed them.
+  summary: Half educational, half professional. DOS viruses written in assembler in an isolated lab, and an antivirus that detected and removed them.
   directions:
     security:
       rank: 2
-      blurb: Where the security thread starts — proof-of-concept DOS viruses written in an isolated lab to understand infection, stealth and self-modifying code, followed by an antivirus that detected and removed them. Harmless by construction; instructive for life.
+      blurb: Where the security thread starts. Half educational, half professional — DOS viruses in an isolated lab, and the antivirus that detected and removed them.
     systems:
       rank: 3
-      blurb: Low-level x86 assembler — interrupt hooking, memory-resident code, file-format surgery.
+      blurb: x86 assembler on DOS, for the virus lab and for the antivirus that cleaned up after it.
 
 - id: pic-projects
   title: PIC microcontroller projects — assembler, C++, Bluetooth LE
-  period: 1997 –
-  start: 1997
+  period: 2015 –
+  start: 2015
   role: Designer, developer
   tech: [PIC assembler, XC8 C++, Arduino, Bluetooth 5.0 (Toshiba PAN1762), simulator]
-  summary: Microcontroller work since 1997 — PIC in assembler, later XC8 C++ and Arduino; an IoT device with a Toshiba PAN1762 Bluetooth 5.0 module; an own simulator for firmware testing.
+  summary: Microcontroller work since about 2015 — PIC in assembler, XC8 C++ and Arduino; an IoT device with a Toshiba PAN1762 Bluetooth 5.0 module; an own simulator for firmware testing.
   directions:
     embedded:
       rank: 1
-      blurb: Nearly three decades of PIC — assembler first, XC8 C++ later, Arduino where it fits. An IoT device around the Toshiba PAN1762 Bluetooth 5.0 module, and an own simulator so firmware can be tested before the hardware exists.
+      blurb: PIC assembler, XC8 C++ and Arduino since about 2015. An IoT device around the Toshiba PAN1762 Bluetooth 5.0 module, and an own simulator so firmware can be tested before the hardware exists.
     systems:
       rank: 3
       blurb: Firmware in assembler and C++ on hardware with kilobytes, not gigabytes.
-
-- id: competitions
-  title: All-Russian Olympiad in Informatics
-  period: 1997
-  start: 1997
-  end: 1997
-  role: Finalist
-  tech: [Pascal]
-  summary: 4th of about 100 finalists at the IX All-Russian Olympiad in Informatics, St Petersburg, after winning the Moscow round.
-  link: https://neerc.ifmo.ru/school/archive/1996-1997/ru-olymp-roi-1997-standings.html
-  link_text: official standings
-  directions:
-    languages:
-      rank: 3
-      blurb: 4th of about 100 finalists at the national olympiad, St Petersburg — the algorithmic habits everything since was built on.

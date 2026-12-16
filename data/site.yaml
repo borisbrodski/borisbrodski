@@ -9,7 +9,6 @@ github: borisbrodski
 x: BorisBrodski
 domain: brodski.name
 opensource_hub: https://openbrod.org
-languages: "English (fluent), German (near-native), Russian (native), Hebrew (intermediate), French (beginner)"
 
 # The three "Now" cards on the hub.
 now:
@@ -22,7 +21,7 @@ now:
     link: /ai/
     link_text: AI & machine learning →
   - title: Architecture at scale
-    text: Chief architect since 2012 on a public-sector Java EE platform with 15+ engineers; Kubernetes, Podman and Puppet for the infrastructure around it.
+    text: Chief architect since 2012 on a public-sector Java EE platform with 25+ engineers; Kubernetes, Podman and Puppet for the infrastructure around it.
     link: /java/
     link_text: Java enterprise →
 
@@ -74,7 +73,7 @@ directions:
     nav: Embedded
     title: Microcontrollers & IoT
     short: PIC assembler and C++, Arduino, Bluetooth LE, hardware the software has to respect.
-    since: 1997
+    since: 2015
     accent: "#4d6a2f"
     related: [systems, security]
   - slug: systems

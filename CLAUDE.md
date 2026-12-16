@@ -27,10 +27,10 @@ that is not already on the site. Email `Boris@Brodski.name` and city `Düsseldor
 - Keep the generated `_site/` out of git.
 
 ## PDFs
-Drop `static/cv/boris-brodski-skills.pdf` (skills timeline), `static/cv/boris-brodski-<slug>.pdf`
-(one-page CV per direction) and `static/cv/*-de.pdf` (full German Qualifikationsprofil). The build
-links them automatically when present. The skills PDF is the one with no phone number, street
-address, date of birth, or certificate scans.
+The site publishes one file: `static/cv/boris-brodski-skills.pdf`, the two-page skills timeline.
+The build links it from the header, the homepage, every direction page, and the CV page.
+One-page direction CVs and the German Qualifikationsprofil stay off this repository. They contain,
+or can contain, a phone number, a street address, a date of birth, or certificate scans.
 
 ## Search indexing
 The site must stay reachable by direct link but must not appear in search engines. Every HTML

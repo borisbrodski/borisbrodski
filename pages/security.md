@@ -1,6 +1,6 @@
 ---
 title: Security & AI security
-lead: Twenty-eight years of asking what still holds when a component is hostile — from DOS viruses in an isolated lab to cryptographic design, reverse engineering, hardened public-sector architectures, and now the security of AI models and the agents built on them.
+lead: Twenty-eight years of asking what still holds when a component is hostile — from a DOS virus lab and antivirus to cryptographic design, reverse engineering, hardened public-sector architectures, and now the security of AI models and the agents built on them.
 description: Boris Brodski — security architect with a degree focused on security and verification, cryptographic design, reverse engineering (x86, OllyDbg, Java bytecode), and current work on AI security, trojaned open-weight models and secure agent runtimes.
 pitch:
   - "**Degree in security.** Diplom-Informatiker at TU Dortmund, focus area *Sicherheit und Verifikation*, grade 1.5."
@@ -10,7 +10,7 @@ pitch:
 ---
 ## The thread
 
-It started in 1998 with proof-of-concept DOS viruses written in an isolated lab — to understand infection, stealth and self-modifying code — and the antivirus that caught them. The degree that followed had security and verification as its focus area. The first professional project was a transparent encryption layer for banking software; the next ones were a copy-protection scheme with hardware-bound licences and the bytecode encryption of a scripting language I had designed.
+It started in 1998 with a DOS virus lab and the antivirus that caught them, half educational and half professional, in an isolated lab. The degree that followed had security and verification as its focus area. The first project for a software vendor, in 2001, was a transparent encryption layer for banking software; the next ones were a copy-protection scheme with hardware-bound licences and the bytecode encryption of a scripting language I had designed.
 
 The reverse-engineering side kept pace: assembler-level debugging and x86 disassembly with OllyDbg through the 2000s, Java bytecode analysis and injection from 2010 on. Knowing how a protection is broken is the only reliable way to design one.
 

@@ -14,7 +14,7 @@ All my open-source work is collected at **[openbrod.org](https://openbrod.org)**
 
 ## The projects
 
-**7-Zip-JBinding** is the long-runner: a Java binding for the 7-Zip compression algorithms, founded in November 2007 and maintained ever since, with native builds for Windows, Linux and macOS in 32 and 64 bit plus ARM. Around ten thousand downloads a month on Maven Central.
+**7-Zip-JBinding** is the long-runner: a Java binding for the 7-Zip compression algorithms, founded in November 2007 and maintained ever since, with native builds for Windows, Linux and macOS in 32 and 64 bit plus ARM. About 450,000 downloads on Maven Central in a recent three-month window (late 2026).
 
 **Torhaus** is the newest: a framework that runs any AI agent harness in kernel-enforced compartments with default-deny egress, a credential broker and a tamper-evident audit log — built on the assumption that the model itself may be hostile. Apache-2.0, early development.
 

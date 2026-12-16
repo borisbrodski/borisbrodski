@@ -91,6 +91,7 @@ p { margin: 0 0 0.9em; }
 }
 .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
 .btn:hover { filter: brightness(1.08); text-decoration: none; }
+.nav a.nav-pdf { font-weight: 700; color: var(--accent); }
 
 /* cards and tiles */
 .cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }

@@ -6,18 +6,19 @@ career:
   - period: 2001 – 2007
     text: Software developer at a vendor for banking and real-estate software — cryptographic layer, the IDScript language, copy protection.
   - period: 1997 – 2000
-    text: "Origins: finalist at the IX All-Russian Olympiad in Informatics (4th of about 100, St Petersburg 1997); DOS virus lab and antivirus; a Unix-like kernel in 386 assembler; first PIC microcontroller projects."
+    text: "Origins: finalist at the IX All-Russian Olympiad in Informatics (4th of about 100, St Petersburg 1997); a DOS virus lab and antivirus, half educational and half professional; a Unix-like kernel in 386 assembler."
 
 education:
   - period: 2001 – 2007
     text: "**Diplom-Informatiker, TU Dortmund** — focus area *Sicherheit und Verifikation* (security and verification), minor in physics, overall grade *sehr gut* (1.5)."
   - period: 2018 – 2019
     text: Deep Learning Specialization (deeplearning.ai, five courses) and Reinforcement Learning (Coursera).
-  - period: 2019 –
-    text: MIT 18.650 Statistics for Applications (online).
+  - period: 2019 – 2026
+    text: MIT 18.650 Statistics for Applications (online), taken again in 2026.
   - period: 2011
     text: Certified SOPERA Developer and Administrator (SOA platform).
   - period: 1997
     text: "IX All-Russian Olympiad in Informatics, St Petersburg — 4th of about 100 finalists ([standings](https://neerc.ifmo.ru/school/archive/1996-1997/ru-olymp-roi-1997-standings.html)), after winning the Moscow round."
 
-beyond: "Unicycling — 26-inch touring unicycle, ultimate wheel, volunteer coach at a high school. Diving (AOWD), kung fu, skiing and snowboarding, chess, pool billiard."
+languages: "English (fluent), German (near-native, 26 years in Germany), Russian (native), French (beginner)"
+beyond: "Unicycling — 26-inch touring unicycle, ultimate wheel, volunteer coach at a high school. Sailing (German SKS), wakeboarding, diving (AOWD), kung fu, skiing and snowboarding, chess, pool billiard."

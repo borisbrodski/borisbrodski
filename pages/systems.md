@@ -10,7 +10,7 @@ pitch:
 ---
 ## 7-Zip-JBinding
 
-The flagship: a JNI-conformant C++ library around the 7-Zip algorithms with an archive-format-independent Java API, password-protected and multi-part archives, built for Windows, Linux and macOS in 32 and 64 bit plus ARM, with a test suite that runs on every target. Founded in 2007, maintained since, around ten thousand downloads a month on Maven Central. Heavy C++ metaprogramming inside; a simple API outside.
+The flagship: a JNI-conformant C++ library around the 7-Zip algorithms with an archive-format-independent Java API, password-protected and multi-part archives, built for Windows, Linux and macOS in 32 and 64 bit plus ARM, with a test suite that runs on every target. Founded in 2007, maintained since, about 450,000 downloads on Maven Central in a recent three-month window (late 2026). Heavy C++ metaprogramming inside; a simple API outside.
 
 ## Bridges and ports
 
